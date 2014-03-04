@@ -1,14 +1,4 @@
-Name | Cost | Surveys | Emails | SMS | Feedback | diaries | exp. sampl. | mobile-ready layout | offline-capable (mobile) | <abbr title="What you see is what you get">WYSIWYG</abbr>  surveys | encryption | conditional questions
---- | --- | --- | - | - | ---- | - | - | - | - | - | ---- | -
-formr | free | y | y | n | y (using R) | y | y | y | n | n | y (SSL) | y
-
-
-First Header  | Second Header
-------------- | -------------
-Content Cell  | Content Cell
-Content Cell  | Content Cell
-
-
-Name  | Cost | Surveys | Emails | SMS | Feedback    | diaries
------ | ---- | ------- | ------ | --- | ----------- | ------- 
-formr | free | y       | y      | n   | y (using R) | y
+Name | Cost | License | Platform | Surveys | Send Emails/SMS | Feedback | diaries | exp. sampl. | mobile-ready layout | offline-capable (mobile) | <abbr title="What you see is what you get">WYSIWYG</abbr>  surveys | encryption | conditional questions
+--- | --- | --- | --- | --- | --- | ---- | --- | --- | --- | --- | --- | ---- | ---
+[formr](https://formr.org) | free, hosted | open (freeBSD licence) | any (browser-based) | + | +/- (can be done via API calls) | + (any, using R) | + | + | + | - | - | + (SSL) | + (any, using R)
+[enketo](https://enketo.org/) | limited free hosted plan, paid from $19-149/month | open (Apache licence), but subset of features | any (browser-based) | + | -/- | - (maybe using skip logic) | - | - | + | + | - | + (SSL) | +
