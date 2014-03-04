@@ -1,4 +1,4 @@
-Name | Cost | License | Platform | Surveys | Send Emails/SMS | Feedback | diaries | exp. sampl. | mobile-ready layout | offline-capable (mobile) | <abbr title="What you see is what you get">WYSIWYG</abbr>  surveys | encryption | conditional questions
+Name | Cost | License | Platform | Surveys | Send Emails/SMS | Feedback | diaries | exp. sampl. | mobile-ready layout | offline-capable (mobile) | <abbr title="What you see is what you get">WYSIWYG</abbr>  surveys | power-user surveys | encryption | conditional questions
 --- | --- | --- | --- | --- | --- | ---- | --- | --- | --- | --- | --- | ---- | ---
-[formr](https://formr.org) | free, hosted | open (freeBSD licence) | any (browser-based) | + | +/- (can be done via API calls) | + (any, using R) | + | + | + | - | - | + (SSL) | + (any, using R)
-[enketo](https://enketo.org/) | limited free hosted plan, paid from $19-149/month | open (Apache licence), but subset of features | any (browser-based) | + | -/- | - (maybe using skip logic) | - | - | + | + | - | + (SSL) | +
+[formr](https://formr.org) | free, hosted | open (freeBSD licence) | any (browser-based) | + | +/- (can be done via API calls) | + (any, using R) | + | + | + | - | - | + (table-based) | + (SSL) | + (any, using R)
+[enketo](https://enketo.org/) | limited free hosted plan, paid from $19-149/month | open (Apache licence), but subset of features | any (browser-based) | + | -/- | - (maybe using skip logic) | - | - | + | + | - | + (table-based) | + (SSL) | +
