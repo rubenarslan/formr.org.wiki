@@ -1,4 +1,8 @@
-Name | Cost | License | Platform | Surveys | Send Emails/SMS | Feedback | diaries | exp. sampl. | mobile-ready layout | offline-capable (mobile) | <abbr title="What you see is what you get">WYSIWYG</abbr>  surveys | power-user surveys | encryption | conditional questions
---- | --- | --- | --- | --- | --- | ---- | --- | --- | --- | --- | --- | ---- | ---
-[formr](https://formr.org) | free, hosted | open (freeBSD licence) | any (browser-based) | + | +/- (can be done via API calls) | + (any, using R) | + | + | + | - | - | + (table-based) | + (SSL) | + (any, using R)
-[enketo](https://enketo.org/) | limited free hosted plan, paid from $19-149/month | open (Apache licence), but subset of features | any (browser-based) | + | -/- | - (maybe using skip logic) | - | - | + | + | - | + (table-based) | + (SSL) | +
+Name | Cost | License | Platform | Surveys | Send Emails/SMS | Feedback | diaries | exp. sampl. | mobile-ready layout | offline-capable (mobile) | <abbr title="What you see is what you get">WYSIWYG</abbr>  surveys | power-user surveys | encryption | conditional questions | upload files | capture camera output | geolocation
+--- | --- | --- | --- | --- | --- | ---- | --- | --- | --- | --- | --- | ---- | ---- | ---  | ---  | --- | ---
+[formr](https://formr.org) | free, hosted | open (freeBSD licence) | any (browser-based) | + | +/- (can be done via API calls) | + (any, using R) | + | + | + | - | - | + (table-based) | + (SSL) | + (any, using R) | limited (images work) | - | +
+[enketo](https://enketo.org/) | limited free hosted plan, paid from $19-149/month | open (Apache licence), but subset of features | any (browser-based) | + | -/- | - (maybe using skip logic) | - | - | + | + | - | + (table-based) | + (SSL) | + | + | - | + (+ maps)
+[Wufoo](http://www.wufoo.com/) | extremely limited free hosted plan, paid from $15-200/month, payment per entry | closed-source | any (browser-based) | + | +/- | - | - | - | ? | ? | + | - | + (SSL) | + | + | - | -
+[Unipark](http://www.unipark.info/) | extremely limited free 2 week trial, paid from €30-359/month | closed-source | any (browser-based) | + | ?/- | - | - | - | ? | ? | + | - | ? | + | ? | ? | ?
+
+
