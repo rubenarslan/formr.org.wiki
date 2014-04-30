@@ -7,5 +7,6 @@ Name | Cost | License | Platform | Surveys | Send Emails/SMS | Feedback | diarie
 [Unipark](http://www.unipark.info/) | extremely limited free 2 week trial, paid from €30-359/month | closed-source | any (browser-based) | + | ?/- | - | - | - | ? | ? | + | - | ? | + | ? | ? | ? | + | +?
 
 
-Another feature comparison here (down atm)
-http://blog.formstack.com/2013/formstack-vs-wufoo-vs-surveymonkey/
+Another feature comparison here
+http://blog.formstack.com/2013/formstack-vs-wufoo-vs-surveymonkey/ and here
+https://en.wikipedia.org/wiki/Comparison_of_survey_software
