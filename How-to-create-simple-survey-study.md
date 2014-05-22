@@ -11,4 +11,5 @@ You can use one or more surveys as main parts of a run. It is necessary to place
 4.	If you have more than one survey, repeat this step. You may want to rearrange the order of your surveys – you can do so by changing the numbers on the left hand side.
 5.	__Adding a stop-button__. It is essential to add a stop-button to every run. This marks the end of the run and signals the participants that they have completed your study. Add a stop button by clicking on the icon with a square on it. Fill in a title and a text that will be displayed to your participants. Then save your changes. 
 6.	__Make your study public__. By clicking the “Play” and “Public” buttons you start the run and make it public. It will now be shown on the formR homepage and you can invite participants by sending them a link. The link to your study will be: https://formr.org/name_of_your_study (with name_of_your_study being the actual name of your study)
+7.	__Access your results__. You can find your results under survey -> “show results”. You can export results in different file types. “Export results” is a short cut to download results.
 
