@@ -10,20 +10,14 @@ Creating the Feedback
 The next step is plotting the Feedback in formR so it can be viewed by the participants of your study. 
 The following text is an example that shows how to tell formR to generate and plot Feedback. 
 
-Code	Notes	Coding language
-# Feedback	This in an example of how you can introduce the Feedback and specific scales to your participants
-	Markdown
-### Your extraversion		
-__Extraverted people are sociable, outgoing, loud and the center of attention.__
-		
-‘’’{r}	This tells formR to run the program “R”	
-Name_of_your_study$Extraversion = (Name_of_your_study$BFI_extra - 3.50) / 0.64 
-	Replace “Name_of_your_study”, “Extraversion”, “BFI_extra” with your own names. In this example, 3.50 is the mean value and 0.64 is the SD (standard deviation) of the extraversion scale in the BFI for a normalized sample. Replace these values with the mean and SD of the scale you want to plot. 
-	
-qplot_on_normal(Name_of_your_study$Extraversion, xlab = "Extraversion", ylab = "percentage of people with this value")	‘xlab =’ determines the title of the x-axis while ‘ylab =’ determines the title of the y-axis
-	
-‘’’	This ends the running of “R” and the plotting of the Feedback	
+<<<<<TABELLE1>>>>>
 
 With these instructions, formR plots a normal distribution and marks where your participant is placed on the distribution. 
 This will look like the picture shows:
+<<<<<BILD>>>>>
+The blue line shows the participant that he/she is more extraverted than most of the population.
 
+Written Feedback 
+The following expression creates Feedback in a standardized pattern, depending on the range of standard deviation your participants score is in.
+
+<<<<<<<TABELLE2>>>>>>
