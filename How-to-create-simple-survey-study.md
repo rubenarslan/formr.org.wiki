@@ -13,4 +13,5 @@ You can use one or more surveys as main parts of a run. It is necessary to place
 6.	__Make your study public__. By clicking the “Play” and “Public” buttons you start the run and make it public. It will now be shown on the formR homepage and you can invite participants by sending them a link. The link to your study will be: https://formr.org/name_of_your_study (with name_of_your_study being the actual name of your study)
 7.	__Access your results__. You can find your results under survey -> “show results”. You can export results in different file types. “Export results” is a short cut to download results.
 
+![](https://cloud.githubusercontent.com/assets/7149879/3052483/6672789c-e19b-11e3-9bf8-8a5e1e915e4d.jpg)
 ---Bild---
