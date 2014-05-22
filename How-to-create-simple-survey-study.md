@@ -14,4 +14,3 @@ You can use one or more surveys as main parts of a run. It is necessary to place
 7.	__Access your results__. You can find your results under survey -> “show results”. You can export results in different file types. “Export results” is a short cut to download results.
 
 ![](https://cloud.githubusercontent.com/assets/7149879/3052483/6672789c-e19b-11e3-9bf8-8a5e1e915e4d.jpg)
----Bild---
