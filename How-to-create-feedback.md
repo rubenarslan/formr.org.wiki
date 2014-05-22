@@ -14,7 +14,7 @@ The following text is an example that shows how to tell formR to generate and pl
 
 With these instructions, formR plots a normal distribution and marks where your participant is placed on the distribution. 
 This will look like the picture shows:
-<<<<<BILD>>>>>
+![](https://cloud.githubusercontent.com/assets/7149879/3052569/8cdc0ace-e19c-11e3-9b72-888036564101.jpg)
 The blue line shows the participant that he/she is more extraverted than most of the population.
 
 Written Feedback 
