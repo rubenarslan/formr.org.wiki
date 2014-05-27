@@ -2,7 +2,7 @@
 #####…generate and plot Feedback 
 If you want to generate Feedback that gives your participants an impression of how they scored, you need the program (R) to identify and aggregate the intended scales of items. There are certain conventions that make this step as easy as possible. 
 #### Naming the items
-#### When naming your items pay attention to the following conventions:
+##### When naming your items pay attention to the following conventions:
 1.	Make sure it´s clear which item belongs to which test and scale. For example, if your first item is an item of the extraversion-scale of the Big Five Inventory (BFI), you should name this item `BFI_extra1`. The second item would be `BFI_extra2` and so on. 
 2.	If your item is reversed and therefore the results of this item have to be converted, you should mark this item by adding `R` to the item-name. Consequently, if the first extraversion-item was reversed, it should be named `BFI_extra1R`.
 
