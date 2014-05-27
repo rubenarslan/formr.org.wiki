@@ -9,6 +9,7 @@ If you want to generate Feedback that gives your participants an impression of h
 If you consistently follow these conventions, the program will be able to identify your scales on its own. 
 Creating the Feedback
 
+#### Plotting Feedback
 The next step is plotting the Feedback in formR so it can be viewed by the participants of your study. 
 The following text is an example that shows how to tell formR to generate and plot Feedback. 
 
@@ -20,7 +21,7 @@ This will look like the picture shows:
 
 *The blue line shows the participant that he/she is more extraverted than most of the population.*
 
-Written Feedback 
+##### Written Feedback 
 The following expression creates Feedback in a standardized pattern, depending on the range of standard deviation your participants score is in.
 
 <<<<<<<TABELLE2>>>>>>
