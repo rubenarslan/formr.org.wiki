@@ -1,4 +1,8 @@
-There's not much here yet, please check the [documentation](https://formr.org/public/documentation).
+## Documentation
+The [documentation](https://formr.org/public/documentation) at formr.org is extensive.
+
+## [FAQ](https://github.com/rubenarslan/formr.org/wiki/FAQ---frequently-asked-questions)
+Frequently asked questions answered here.
 
 ## How to
 - [How to create a simple survey study](https://github.com/rubenarslan/formr.org/wiki/How-to-create-simple-survey-study)
