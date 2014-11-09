@@ -3,9 +3,9 @@
 #####...generate a link to another study
 If you want to connect two runs in one study you have to generate a link that leads your participants from run1 to run2. In our case we want to connect a self-rating(1) with a peer-report(2). 
 
-(1) Self-report: 
+(1) Self-report: <br>
 Name of the survey: Focal_Studie <br>Name of the run: Freundschaft_Focal 
-(2) Peer-report:
+(2) Peer-report: <br>
 Name of the survey: Peer_Studie <br>Name of the run: Freundschaft_Peer
 
 ![](https://cloud.githubusercontent.com/assets/7149879/3052510/bc45d46c-e19b-11e3-8fd8-eb890f966c41.jpg)
