@@ -5,8 +5,9 @@ The code below generates such a link:
 --Tabelle1---
 ![](https://cloud.githubusercontent.com/assets/7149879/3052510/bc45d46c-e19b-11e3-8fd8-eb890f966c41.jpg)
 
-Um im Nachhinein feststellen zu können, welche Daten aus study2 zu welchen Daten aus study1 gehören, muss das survey für study1 (zumindest teilweise) den session code von study1 in den eigenen Daten abspeichern. Dies erreicht man, indem man im excel sheet für study2 folgendes item ganz am Anfang einfügt: get anchor (als type).
-In den Ergebnissen für dieses survey wird nun unter dem Namen, den Sie diesem item gegeben haben, der Teil des session codes angezeigt, der in dem von Ihnen generierten Link zu finden ist (in unserem Beispiel sind das die ersten 20 Zufallszahlen des session codes). So kann man im Nachhinein die Daten aus study2 über den session code den dazugehörigen Daten aus study1 zuordnen. 
+To determine in the end which data from study 1 and 2 belong together, the results of study2 must involve the individual session codes of the participants from study1. Therefore, you can add the following item to the beginning of the excel sheet of study2: "get anchor" (in the column "type").
+As always you can give that item a self-chosen name. In the results of this survey under this name you can find the part of the session code which is included in the generated link (in our example the first 20 digits of the session codes are used). 
+With the help of the session code you can in the end couple the data from study2 with the data from study1.
 
 ![](https://cloud.githubusercontent.com/assets/7149879/3052514/c1c535fe-e19b-11e3-853f-b336a6019303.jpg)
 
