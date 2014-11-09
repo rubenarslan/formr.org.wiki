@@ -16,11 +16,15 @@ When you include the following code in the run of study1 (e.g. in the stop butto
 `r paste0('https://dev.formr.org/Freundschaft_Peer/?anchor=',stringr::str_sub( survey_run_sessions$session, 1, 20) )`
 [Replace “Freundschaft_Peer” with the name of your study2.]
 
+![](file:///F:/formr/email_field.jpg)
+
 To determine in the end which data from study 1 and 2 belong together, the results of study2 must involve the individual session codes of the participants from study1. Therefore, you can add the following item to the beginning of the excel sheet of study2: "get anchor" (in the column "type").
 As always you can give that item a self-chosen name. In the results of this survey under this name you can find the part of the session code which is included in the generated link (in our example the first 20 digits of the session codes are used). 
 With the help of the session code you can in the end couple the data from study2 with the data from study1.
 
 ![](https://cloud.githubusercontent.com/assets/7149879/3052514/c1c535fe-e19b-11e3-853f-b336a6019303.jpg)
+
+
 
 The session code of study1 (can be found under ´show results´)
 ![](https://cloud.githubusercontent.com/assets/7149879/3052518/c60e3836-e19b-11e3-85e9-dcd725384738.jpg)
