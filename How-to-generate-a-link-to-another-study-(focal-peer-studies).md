@@ -4,7 +4,7 @@
 If you want to connect two runs in one study you have to generate a link that leads your participants from run1 to run2. In our case we want to connect a self-rating(1) with a peer-report(2). 
 
 (1) Self-report: <br>
-Name of the survey: Focal_Studie <br>Name of the run: Freundschaft_Focal 
+Name of the survey: Focal_Studie <br>Name of the run: Freundschaft_Focal <br>
 (2) Peer-report: <br>
 Name of the survey: Peer_Studie <br>Name of the run: Freundschaft_Peer
 
