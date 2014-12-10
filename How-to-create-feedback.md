@@ -13,7 +13,31 @@ Creating the Feedback
 The next step is plotting the Feedback in formR so it can be viewed by the participants of your study. 
 The following text is an example that shows how to tell formR to generate and plot Feedback. 
 
-<<<<<TABELLE1>>>>>
+```{r error=F}
+opts_chunk$set(fig.width=10,fig.height=8)
+library(ggplot2); library(reshape2); library(car); library(formr)
+
+## automatisch Daten & Zahlen und so richtig erkennen
+Bindungsbefragung = formr_recognise(results= Bindungsbefragung , item_list = NULL)
+# automatisch Skalen bilden, items mit R am Ende werden automatisch umgedreht
+Bindungsbefragung = formr_aggregate(results=Bindungsbefragung, item_list = NULL)
+```
+<br><br>
+### Ihre Bindung zum Partner
+<br><br>
+```{r}
+Bindungsbefragung$Sicherheit = (Bindungsbefragung$BBE_sicher - 4.35) / 0.53
+Bindungsbefragung$Abhaengigkeit = (Bindungsbefragung$BBE_abhaengig - 2.82) / 0.68
+
+Bindungstyp = melt(Bindungsbefragung[,c("session", "Sicherheit", "Abhaengigkeit") ], id = 'session')
+
+qplot_on_bar(Bindungstyp, "Ihr Wert", "Eigenschaft") 
+
+```
+<br><br>
+```{r}
+qplot_on_normal(Bindungsbefragung$Sicherheit, xlab = "Sicherheit", ylab = "Prozentzahl anderer Menschen mit diesem Wert")
+```
 
 With these instructions, formR plots a normal distribution and marks where your participant is placed on the distribution. 
 This will look like the picture shows:
