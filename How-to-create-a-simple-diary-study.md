@@ -30,3 +30,9 @@ You can combine the present example of a diary study with further elements, such
 For more examples of diary studies see: ….
 
 Some Screenshots of the run for a diary study:
+
+![pause_beschriftet](https://cloud.githubusercontent.com/assets/9640411/5381195/54f53142-809f-11e4-83f5-1a8b22a0f78f.jpg)
+
+![skip_forward](https://cloud.githubusercontent.com/assets/9640411/5381206/5e9bb086-809f-11e4-8852-bc555b751eb0.jpg)
+
+![skip_back_and_stop_beschriftet](https://cloud.githubusercontent.com/assets/9640411/5381197/5ab2ad58-809f-11e4-8ed2-0400af85edfb.jpg)
