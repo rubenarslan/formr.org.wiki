@@ -48,4 +48,6 @@ This will look like the picture shows:
 ##### Written Feedback 
 The following expression creates Feedback in a standardized pattern, depending on the range of standard deviation your participants score is in.
 
-<<<<<<<TABELLE2>>>>>>
+<br><br>
+Diese Grafik zeigt Ihnen: <br><br>`r feedback_chunk(Bindungsbefragung$Sicherheit, c("Sie sind ängstlich gebunden.","Sie sind eher ängstlich gebunden.", "Sie sind durchschnittlich sicher gebunden.", "Sie sind eher sicher gebunden", "Sie sind sicher gebunden."))`
+<br><br>
