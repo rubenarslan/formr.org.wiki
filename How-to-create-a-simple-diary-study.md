@@ -5,17 +5,31 @@ In a diary study participants are requested to complete a questionnaire several 
 
 In the following examaple you want participants to complete a daily mood questionnaire for a whole week. Such a simple diary study can be structured in the following way:
 
+![survey](https://cloud.githubusercontent.com/assets/9640411/5381217/742d6fde-809f-11e4-9a0a-d082bf0904e3.jpg)
+
 Before the actual diary study begins, you can inquire after personal information and participant's email.This questionnaire appears only once.
+
+![pause](https://cloud.githubusercontent.com/assets/9640411/5381220/74323820-809f-11e4-92e6-d514f6b3a5d7.jpg)
 
 The pause ensures that participants can only complete the survey when a specific time of the day is reached (e.g. 6pm). Before that time the survey is not accessible. 
 
+![email](https://cloud.githubusercontent.com/assets/9640411/5381221/74326016-809f-11e4-8737-c838f2060cb7.jpg)
+
 At 6 pm an email invitation with the link of the study is sent. Participants are asked 	to complete the survey.
 
-(Adding here a Skip Forward has some advantages which will be discussed in the section below)
+
+
+(Adding a Skip Forward here has some advantages which will be discussed in the section below)
+
+![survey](https://cloud.githubusercontent.com/assets/9640411/5381217/742d6fde-809f-11e4-9a0a-d082bf0904e3.jpg)
 
 When participant follow the link the actual survey called “diary” containing your diary questions is now accessible. 
 
- With the aid of a Skip Backward prticipants jump back to position 2, the pause, when the survey is completed. 
+![skip_backwards](https://cloud.githubusercontent.com/assets/9640411/5381222/74326408-809f-11e4-8125-e4283863adf5.jpg)
+
+With the aid of a Skip Backward prticipants jump back to position 2, the pause, when the survey is completed. 
+
+![stop](https://cloud.githubusercontent.com/assets/9640411/5381219/743162ec-809f-11e4-8897-86aee59b709c.jpg)
 
 A Stop point indicates the end of your diary study. Participants only arrive here when 	the survey was completed as often as requested, i.e. 7 days in a row. 
 
