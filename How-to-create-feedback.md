@@ -23,7 +23,7 @@ Bindungsbefragung = formr_recognise(results= Bindungsbefragung , item_list = NUL
 Bindungsbefragung = formr_aggregate(results=Bindungsbefragung, item_list = NULL)
 ```
 <br><br>
-###### Ihre Bindung zum Partner
+Ihre Bindung zum Partner
 <br><br>
 ```{r}
 Bindungsbefragung$Sicherheit = (Bindungsbefragung$BBE_sicher - 4.35) / 0.53
