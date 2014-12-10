@@ -17,7 +17,7 @@ The pause ensures that participants can only complete the survey when a specific
 
 At 6 pm an email invitation with the link of the study is sent. Participants are asked 	to complete the survey.
 
-
+![skip](https://cloud.githubusercontent.com/assets/9640411/5381218/742ff8ee-809f-11e4-8de5-079566628d7d.jpg)
 
 (Adding a Skip Forward here has some advantages which will be discussed in the section below)
 
