@@ -1,5 +1,5 @@
 How to...
-...create a simple diary study
+...create a simple diary study (under construction)
 
 In a diary study participants are requested to complete a questionnaire several times or even regularly, e.g. every day for a month. Therefore, it is crucial to create a loop in the run so that participants jump back to the actual survey whenever a specific condition is fulfilled. Moreover, you probably want to send reminder emails to your participants to ensure their regular participation. 
 
