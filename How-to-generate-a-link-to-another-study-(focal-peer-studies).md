@@ -11,7 +11,7 @@ Name of the survey: Peer_Studie <br>Name of the run: Freundschaft_Peer
 ![](https://cloud.githubusercontent.com/assets/7149879/3052510/bc45d46c-e19b-11e3-8fd8-eb890f966c41.jpg)
 
 When you include the following code in the run of study1 (e.g. in the stop button, in an email field or both), a link is generated which leads participants to run2: 
-``r paste0('https://dev.formr.org/Freundschaft_Peer/?anchor=',stringr::str_sub( survey_run_sessions$session, 1, 20) )`` <br>
+`r paste0('https://dev.formr.org/Freundschaft_Peer/?anchor=',stringr::str_sub( survey_run_sessions$session, 1, 20) )` <br>
 [Replace “Freundschaft_Peer” with the name of your study2.]
 
 
