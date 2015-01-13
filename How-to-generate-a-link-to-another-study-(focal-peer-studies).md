@@ -27,8 +27,6 @@ With the help of the session code you can couple the data from study2 with the d
 
 ![](https://cloud.githubusercontent.com/assets/7149879/3052514/c1c535fe-e19b-11e3-853f-b336a6019303.jpg)
 
-![](file:///F:/formr/stopp_button.jpg)
-
 The session code of study1 (can be found under ´show results´)
 ![](https://cloud.githubusercontent.com/assets/7149879/3052518/c60e3836-e19b-11e3-85e9-dcd725384738.jpg)
 In the results of study2 (´P_anchor´ is the get anchor item, that gets the session code of study1):
