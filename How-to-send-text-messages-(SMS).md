@@ -2,6 +2,8 @@
 
 Here are sample scripts that will send text messages via Twilio, Clickatell and Massenversand.de. Both are rough-and-ready and might require some tweaking. Feel free to add further providers or to improve on these examples.
 
+The easiest way to add these for now is to add the adapted script to an "External" module and to make sure the script returns false on success (hence it won't redirect). Errors will lead to us reattempting to send the text shortly afterwards.
+
 ## Twilio
 ```r
 library(httr)
