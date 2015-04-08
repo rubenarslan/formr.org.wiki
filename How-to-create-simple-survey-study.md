@@ -1,6 +1,6 @@
 ### How to...
 #####  ...generate a simple questionnaire study
-If this is your first time using formR, it will be helpful to download the example excel sheet (LINK!) that can be found on the formR homepage. In this excel sheet you can find every item type formR has to offer. Create a new survey and upload the example sheet to see how the items work. Following the instructions given, you can generate your own excel sheet with your own items. 
+If this is your first time using formR, it will be helpful to download the example excel sheet (https://formr.org/assets/example_surveys/all_widgets.xlsx) that can be found on the formR homepage. In this excel sheet you can find every item type formR has to offer. Create a new survey and upload the example sheet to see how the items work. Following the instructions given, you can generate your own excel sheet with your own items. 
 In most questionnaires, only one or two item types are used. Try and find out which type fits your purpose best. 
 To create your own study, follow the following steps:
 
