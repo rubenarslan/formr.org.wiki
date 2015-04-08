@@ -6,7 +6,7 @@ To create your own study, follow the following steps:
 
 1.	__Create a new survey__ by uploading your own excel sheet (Don´t forget to check the information about naming your survey).
 You can use one or more surveys as main parts of a run. It is necessary to place your survey in a run to make it accessible for participants. A run is what you would call your study – it offers you additional features like pausing your study, sending eMails or randomising your participants. 
-2.	__Create a new run__ (Don´t forget to check the information about naming your run).
+2.	__Create a new run__. (Don´t forget to check the information about naming your run)
 3.	__Adding a survey__. Click on the icon showing a pencil to open the menu for adding a survey. In the drop-down menu you can now choose your own survey. Save your changes. 
 4.	If you have more than one survey, repeat this step. You may want to rearrange the order of your surveys – you can do so by changing the numbers on the left hand side.
 5.	__Adding a stop button__. It is essential to add a stop button to every run. This marks the end of the run and signals the participants that they have completed your study. Add a stop button by clicking on the icon with a square on it. Fill in a title and a text that will be displayed to your participants. Then save your changes. 
