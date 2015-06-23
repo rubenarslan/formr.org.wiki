@@ -1,25 +1,32 @@
-# Sample implementations of text message APIs
+# Sending text messages via formr
 
-Here are sample scripts that will send text messages via Twilio, Clickatell and Massenversand.de. Both are rough-and-ready and might require some tweaking. Feel free to add further providers or to improve on these examples.
+To support a wide variety of providers, we simply provide R functions which will "call" the respective text messaging providers and transmit your text. This way, you can implement similar functions for other providers and aren't tied to the ones we use.
 
-The easiest way to add these for now is to add the adapted script to an "External" module and to make sure the script returns false on success (hence it won't redirect). Errors will lead to us reattempting to send the text shortly afterwards.
+To send a text message via formr, follow these steps:
 
-## Twilio
-```r
-library(httr)
-To = "492222" # retrieve the stored phone number, you would use something like survey$mobile_number
-From = "15005000"
-Body = paste0("Hey, click this link: https://formr.org/YourStudy/?code=",survey_run_sessions$session )
-Account = "IDID"
-Token = "Tokentokentoken"
-result = POST(
-    paste0("https://api.twilio.com/2010-04-01/Accounts/",Account,"/Messages.json"), 
-    authenticate(Account, Token), 
-    body = list(From = From, To = To, Body = Body)
-)
-result2 = content(result)
-if(is.null(result2$error_code)) { FALSE } else { TRUE }
-```
+1. Add an "External" module to your run (at the position where you want your text to be sent
+2. Now you have two options:
+
+   1. If you want to keep retrying to send a text message if there is an error, write this into the box: 
+   ```r
+   ! text_message_clickatell("49163777848484", 
+         paste0("Hi dear user, please take part in our study again: https://formr.org/YourStudy/?code=",
+         survey_run_sessions$session), 
+         "Your_Provider_Token");
+   ```
+   
+   2. If you'd rather try only once (maybe because you're not sure the number is right, etc.), write this into the box:
+   ```r
+   text_message_clickatell("49163777848484", 
+         paste0("Hi dear user, please take part in our study again: https://formr.org/YourStudy/?code=",
+         survey_run_sessions$session), 
+         "Your_Provider_Token"); 
+   FALSE
+   ```
+
+__Explanation for a/b:__ To formr, if the script inside "External" returns true it understands "keep trying to go there", if it returns false it understands "done there, go on here". The R function of course returns true on success, false on failure (and the `!` inverts that).
+
+Of course you don't have to use Clickatell. Install the [formr R package](https://github.com/rubenarslan/formr/) and experiment with the other providers and look up how to use them with `r ?text_message_twilio()` or `r ?text_message_massenversand()`. You can also examine the code to see how such a text message providers is called using R and maybe adapt it to your own needs. Below you can see a sample script for Clickatell.
 
 ## Clickatell
 
@@ -30,7 +37,7 @@ Body = paste0("Hey, click this link: https://formr.org/YourStudy/?code=",survey_
 Token = "Tokentokentoken"
 result = POST(
     "https://api.clickatell.com/rest/message", 
-    verbose(),
+    verbose(), # so you can see what is happening
     add_headers(
 	"X-Version" = 1,
 	"Content-Type" = "application/json",
@@ -42,48 +49,4 @@ result = POST(
 (result2 = content(result))
 
 if(is.null(result2$error_code)) { FALSE } else { TRUE }
-```
-
-## Massenversand.de
-
-```r
-library(httr) 
-
-nick = test_lt_intro$text_reg_nick # just nickname for adressing the participant 
-
-# this is a shitty way to get a number from a textfield, suggestions for improvement are welcome!
-
-receiver = paste0("0", as.character(test_lt_intro$text_reg_mobile))
-sender = "0123456789" 
-# don't forget to use html character encoding (e.g. for emptyspaces) 
-msg = paste0("Hey%20",nick,",%20click%20this%20link:%20https://dev.formr.org/TestRunLT/?code=", survey_run_sessions$session,collapse="")
-
-id = "xxxxxx" # given by provider 
-pw = "yyyyyy" # ...
-time = "0"  # send now!, see provider API 
-msgtype = "t" # see provider API
-tarif = "OA"  # see provider API
-test = "0" # see provider API
- 
-params = paste0(
-  "test=", test, "&",
-
-  "receiver=",receiver,"&",
-  "sender=",sender,"&",
-  "msg=",msg,"&",
-  "id=",id,"&",
-  "pw=",pw,"&",
-  "time=",time,"&",
-  "msgtype=",msgtype,"&",
-  "tarif=",tarif
-  )
-
-# there are two servers, maybe on should try the other one as well in case of failure ...
-
-answ = GET(paste0("https://gate1.goyyamobile.com/sms/sendsms.asp?",params,sep=""))
-
-
-# returns true if message was not send correctly (see provider API for error codes)
-
-return (rawToChar(answ$content) != "OK")
 ```
