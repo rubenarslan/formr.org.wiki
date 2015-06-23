@@ -26,7 +26,7 @@ To send a text message via formr, follow these steps:
 
 __Explanation for a/b:__ To formr, if the script inside "External" returns true it understands "keep trying to go there", if it returns false it understands "done there, go on here". The R function of course returns true on success, false on failure (and the `!` inverts that).
 
-Of course you don't have to use Clickatell. Install the [formr R package](https://github.com/rubenarslan/formr/) and experiment with the other providers and look up how to use them with `r ?text_message_twilio()` or `r ?text_message_massenversand()`. You can also examine the code to see how such a text message providers is called using R and maybe adapt it to your own needs. Below you can see a sample script for Clickatell.
+Of course you don't have to use Clickatell. Install the [formr R package](https://github.com/rubenarslan/formr/) and experiment with the other providers and look up how to use them with `?text_message_twilio()` or `?text_message_massenversand()`. You can also examine the code to see how such a text message providers is called using R and maybe adapt it to your own needs. Below you can see a sample script for Clickatell.
 
 ## Clickatell
 
