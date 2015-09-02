@@ -7,7 +7,6 @@ If you want to generate Feedback that gives your participants an impression of h
 2.	If your item is reversed and therefore the results of this item have to be converted, you should mark this item by adding `R` to the item-name. Consequently, if the first extraversion-item was reversed, it should be named `BFI_extra1R`.
 
 If you consistently follow these conventions, the program will be able to identify your scales on its own. 
-Creating the Feedback
 
 #### Plotting Feedback
 The next step is plotting the Feedback in formR so it can be viewed by the participants of your study. 
