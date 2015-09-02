@@ -1,5 +1,5 @@
 How to...
-...create a simple diary study (under construction)
+...create a simple diary study
 
 In a diary study participants are requested to complete a questionnaire several times or even regularly, e.g. every day for a month. Therefore, it is crucial to create a loop in the run so that participants jump back to the actual survey whenever a specific condition is fulfilled. Moreover, you probably want to send reminder emails to your participants to ensure their regular participation. 
 
@@ -41,7 +41,6 @@ Adding a Skip Forward to the run can be really beneficial in some cases:
 In the preceding run the diary survey is accessible after 6pm which also includes 11 pm, 3am or 5 pm. That means, when the participant does not react, i.e., complete the survey in the evening, the diary stays accessible during the whole day and thereafter. A Skip Forward alows to integrate a further condition: If the participant reacts within 7 hours, which means he or she follows the link, everything goes on as described above. If the participant does not react the Skip Forward skips the diary survey and jumps directly to the Skip Backward and consequently to the pause. Thus the next diary will only be accessible after 6pm.
 
 You can combine the present example of a diary study with further elements, such as a personalized feedback for participants or additional conditions.
-For more examples of diary studies see: ….
 
 Some Screenshots of the run for a diary study:
 
