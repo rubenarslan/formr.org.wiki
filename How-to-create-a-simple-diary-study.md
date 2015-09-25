@@ -50,4 +50,3 @@ Some Screenshots of the run for a diary study:
 
 ![skip_back_and_stop_beschriftet](https://cloud.githubusercontent.com/assets/9640411/5381197/5ab2ad58-809f-11e4-8ed2-0400af85edfb.jpg)
 
-![hase-wiederkaeuer](https://cloud.githubusercontent.com/assets/14094281/10095173/0e7c3c72-6368-11e5-982e-fcefd8a5d83d.jpg)
