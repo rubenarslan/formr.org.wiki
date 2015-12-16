@@ -7,7 +7,7 @@ To send a text message via formr, follow these steps:
 1. Add an "External" module to your run (at the position where you want your text to be sent
 2. Now you have two options:
 
-   1. If you want to keep retrying to send a text message if there is an error, write this into the box: 
+   1. a) If you want to keep retrying to send a text message if there is an error, write this into the box: 
       ```r
       ! text_message_clickatell("49163777848484", 
          paste0("Hi dear user, please take part in our study again: https://formr.org/YourStudy/?code=",
@@ -15,14 +15,14 @@ To send a text message via formr, follow these steps:
          "Your_Provider_Token");
       ```
    
-   2. If you'd rather try only once (maybe because you're not sure the number is right, etc.), write this into the box:
-   ```r
-   text_message_clickatell("49163777848484", 
+   2. b) If you'd rather try only once (maybe because you're not sure the number is right, etc.), write this into the box:
+      ```r
+      text_message_clickatell("49163777848484", 
          paste0("Hi dear user, please take part in our study again: https://formr.org/YourStudy/?code=",
          survey_run_sessions$session), 
          "Your_Provider_Token"); 
-   FALSE
-   ```
+      FALSE
+      ```
 
 __Explanation for a/b:__ To formr, if the script inside "External" returns true it understands "keep trying to go there", if it returns false it understands "done there, go on here". The R function of course returns true on success, false on failure (and the `!` inverts that).
 
