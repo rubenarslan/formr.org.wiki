@@ -8,12 +8,12 @@ To send a text message via formr, follow these steps:
 2. Now you have two options:
 
    1. If you want to keep retrying to send a text message if there is an error, write this into the box: 
-   ```r
-   ! text_message_clickatell("49163777848484", 
+      ```r
+      ! text_message_clickatell("49163777848484", 
          paste0("Hi dear user, please take part in our study again: https://formr.org/YourStudy/?code=",
          survey_run_sessions$session), 
          "Your_Provider_Token");
-   ```
+      ```
    
    2. If you'd rather try only once (maybe because you're not sure the number is right, etc.), write this into the box:
    ```r
