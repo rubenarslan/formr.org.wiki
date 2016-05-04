@@ -10,16 +10,13 @@ In every case, you need some kind of information, which determines what your par
 ### There are several ways to adapt your survey
 
 1. For specific adaptions you only want to use once or twice: Write your adaption right where you need it
+  > Example: You want information about the girlfriend/ boyfriend of your participant and you already asked, if the current partner is male or female. Use 
+  ```
+  Does your `r ifelse(gender_partner, 'boyfriend', 'girlfriend')` love you?
+  ```
+  > as label of your item. This basic ifelse-function tells formR "if the participant answered the item gender_partner as true, insert boyfriend, if it is not true, insert girlfriend".
 
-> Example: You want information about the girlfriend/ boyfriend of your participant and you already asked, if the current partner is male or female. Use 
-
-```
-Does your `r ifelse(gender_partner, 'boyfriend', 'girlfriend')` love you?
-```
-
-> as label of your item. This basic ifelse-function tells formR "if the participant answered the item gender_partner as true, insert boyfriend, if it is not true, insert girlfriend".
-
-This is a direct approach, but it does not look very nice in your sheet and should only be used if you do not use the adaptions very often.
+   This is a direct approach, but it does not look very nice in your sheet and should only be used if you do not use the adaptions very often.
 
 2. Define variables. Sometimes you will need specific adaptions on several points of your survey. For example, if you want to get information about relationships you will probably write "girlfriend" or "boyfriend" more than once.
   - Add a column called "value" in your sheet and one extra row for every variable you want to define. 
@@ -29,7 +26,7 @@ This is a direct approach, but it does not look very nice in your sheet and shou
   - > Example: Use ifelse-function to define the value `ifelse(gender_partner, "boyfriend", "girlfriend")`. The function used here is the same as above.
 
   - insert your variable where you need it. 
-```
-Insert `r boyfriendgirlfriend` everywhere you want boyfriend or girlfriend (e.g. I like my `r boyfriendgirlfriend`) 
-```
-It is a little more work to define a variable, but now you can use it as often as you like and it looks nicer in your sheet. Please note that you need a submit button between your critical item (e.g. Is your partner male or female?) and the variable-items.
+   ```
+   Insert `r boyfriendgirlfriend` everywhere you want boyfriend or girlfriend (e.g. I like my `r boyfriendgirlfriend`) 
+   ```
+   It is a little more work to define a variable, but now you can use it as often as you like and it looks nicer in your sheet. Please note that you need a submit button between your critical item (e.g. Is your partner male or female?) and the variable-items.
