@@ -11,8 +11,4 @@ So,the solution to your problem would be to add a showif to your tricky item tha
 
 In your excel-sheet, it should look like this:
 
-type	         name	                  showif	  label	                                       choice1	choice2
-mc_button	check		                          Can you answer the following question?	yes	no
-mc_button	tricky_item     typeof check="undefined"  Very tricky question.	                        yes	no
-                                ||check==1//js_only
 
