@@ -15,7 +15,18 @@ In SoSciSurvey make a new page in your survey towards the end. Click PHP code an
 
     $value = value('REF');
     debug($value);
-    $sp = sendPOST( "https://formr.org/api/post/end-last-external/", 
+    $call_formr = sendPOST( "https://formr.org/api/post/end-last-external/", 
        array( "request" => 
-       '{ "run" : { "name" : "Konfliktstudie" , "session" : "' . $value . '" } }') );
-    debug($sp);
+       '{ "run" : { "name" : "NAME_OF_YOUR_RUN" , "session" : "' . $value . '" } }') );
+    debug($call_formr);
+
+With the first line, you get the "REF" value. The lines starting with "debug" are useful to see what's happening in SoSciSurvey's testing mode.
+
+The statement starting with $call_formr makes SoSciSurvey call formr and tell it that the user with the code stored in "REF" has finished the SoSciSurvey.
+
+Until SoSciSurvey has called or the External link has expired in formr, the run in formr will not move on.
+
+Now, if you want to loop a SoSciSurvey for e.g. experience sampling in formr, you can implement a SkipBackward with the condition `finished(externals) < 10`. Until your participant has finished ten external surveys, the run will loop back.
+
+## Potential pitfalls
+- You have to send your participants a link to the formr run (e.g. in an email use {{login_link}}), otherwise formr won't know they've starting filling out the external survey.
