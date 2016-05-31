@@ -4,7 +4,7 @@ Integrating with https://www.soscisurvey.de is fairly simple:
 
 In your run, you include an "External" module with a link to your survey and the user's code, e.g.
 
-     https://www.soscisurvey.de/demo/?q=fb1&r={{login_code}}
+    https://www.soscisurvey.de/demo/?q=fb1&r={{login_code}}
 
 That way the variable called "session" in formr will be stored in a variable called "REF" in your SoSciSurvey data. With these, you can link data between formr and SoSciSurvey.
 
@@ -13,11 +13,11 @@ To do this, turn on "end using API". We'll get to what this means in the next st
 
 In SoSciSurvey make a new page in your survey towards the end. Click PHP code and paste and edit the following snippet:
 
-    $value = value('REF');
-    debug($value);
+    $ref = value('REF');
+    debug($ref);
     $call_formr = sendPOST( "https://formr.org/api/post/end-last-external/", 
        array( "request" => 
-       '{ "run" : { "name" : "NAME_OF_YOUR_RUN" , "session" : "' . $value . '" } }') );
+       '{ "run" : { "name" : "NAME_OF_YOUR_RUN" , "session" : "' . $ref . '" } }') );
     debug($call_formr);
 
 With the first line, you get the "REF" value. The lines starting with "debug" are useful to see what's happening in SoSciSurvey's testing mode.
@@ -30,3 +30,4 @@ Now, if you want to loop a SoSciSurvey for e.g. experience sampling in formr, yo
 
 ## Potential pitfalls
 - You have to send your participants a link to the formr run (e.g. in an email use {{login_link}}), otherwise formr won't know they've starting filling out the external survey.
+- You have to change NAME_OF_YOUR_RUN above to the name of your run.
