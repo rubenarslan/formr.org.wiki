@@ -12,3 +12,4 @@ Frequently asked questions answered here.
 - [How to adapt question texts to e.g. the participant's sex and relationship status](https://github.com/rubenarslan/formr.org/wiki/How-to-adapt-question-texts-to-e.g.-the-participant's-sex-and-relationship-status)
 - [How to generate a link to another study](https://github.com/rubenarslan/formr.org/wiki/How-to-generate-a-link-to-another-study-(focal-peer-studies))
 - [How to create a simple diary study](https://github.com/rubenarslan/formr.org/wiki/How-to-create-a-simple-diary-study)
+- [How to integrate formr with SoSciSurvey](https://github.com/rubenarslan/formr.org/wiki/How-to-combine-formr-with-surveys-from-SoSci-survey)
