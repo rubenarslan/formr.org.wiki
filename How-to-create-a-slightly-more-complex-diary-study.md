@@ -68,3 +68,6 @@ Skip forwards can also be useful to define other conditions or to send different
 You can also split your participants into groups. If you have created random numbers for them (as described in the [item section](https://formr.org/documentation/#available_items) for surveys) or want to separate them by traits you got in the first questionnaire (e.g. men and women or people high/low in neuroticism) you can also make use of a skip forward. Just remember to add skip backwards and make sure you fill in the right positions in your run. 
   
 In the example for the simple diary participants are finished when the have completed a sufficient amount of entries. But you can also define a skip forward for the number of days passed since the first entry or the date. The package lubridate is pretty helpful when creating a diary. You can also use it for calculations and showif’s in your survey.
+  
+  
+You can download the XLSX-Sheets for the example diary [here](https://github.com/AnnaHabermann/diary_sheets/issues/1).
