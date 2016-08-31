@@ -1,6 +1,6 @@
 ###How to...
 
-#####...generate a link to another study
+#####...generate a link to another study (e.g. for peer ratings)
 If you want to connect two runs in one study you have to generate a link that leads your participants from run1 to run2. In the following case we want to connect a self-rating(1) with a peer-report(2). 
 
 (1) Self-report: <br>
@@ -12,7 +12,7 @@ Name of the survey: Peer_Studie <br>Name of the run: Freundschaft_Peer
 
 When you include the following code in the run of study1 (e.g. in the stop button, in an email field or both), a link is generated which leads participants to run2: 
 
-    `r paste0('https://dev.formr.org/Freundschaft_Peer/?anchor=', 
+    `r paste0('https://formr.org/Freundschaft_Peer/?anchor=', 
     stringr::str_sub( survey_run_sessions$session, 1, 20) )`
 
 [Replace “Freundschaft_Peer” with the name of your study2.]
