@@ -2,10 +2,15 @@
 
 To support a wide variety of providers, we simply provide R functions which will "call" the respective text messaging providers and transmit your text. This way, you can implement similar functions for other providers and aren't tied to the ones we use.
 
-To send a text message via formr, follow these steps:
+To send a text message via formr using Clickatell, follow these steps:
 
-1. Add an "External" module to your run (at the position where you want your text to be sent
-2. Now you have two options:
+1. Create a Clickatell account. It’s important that you have access to the Developers’ Central platform, thus, if asked, choose the developers account over a "normal user"-account. 
+
+2. You have to create a REST API: Within the Clickatell-Developers’ Central select "APIs - Set up a new API" and "Add REST API". You have now added a REST API with an authentication token that consists of a sequence of characters and numbers. If you didn’t copy the token directly you can find a list of all generated APIs under "APIs - Manage APIs". If you click on "Info and Help" you will find the authentication token.
+
+3. In formr, add an "External" module to your run (at the position where you want your text to be sent).
+
+4. Now you have two options:
 
    1. a) If you want to keep retrying to send a text message if there is an error, write this into the box: 
       ```r
@@ -24,7 +29,23 @@ To send a text message via formr, follow these steps:
       FALSE
       ```
 
-__Explanation for a/b:__ To formr, if the script inside "External" returns true it understands "keep trying to go there", if it returns false it understands "done there, go on here". The R function of course returns true on success, false on failure (and the `!` inverts that).
+      __Explanation for a/b:__ To formr, if the script inside "External" returns true it understands "keep trying to
+      go there", if it returns false it understands "done there, go on here". The R function of course returns true
+      on success, false on failure (and the `!` inverts that).
+
+5. Change "49163777848484" to the variable, that contains the numbers of your participants, e.g. contact$mobile. You can also start with changing it to your own number to try if your module works. Either way, this is where you define who receives your message.
+
+6. "Your_Provider_Token" is the token we created in step 2.
+
+7. Your final External module should look like this:
+
+      ```r
+      text_message_clickatell(contact$mobile, 
+         paste0("Hi dear user, please take part in our study again: https://formr.org/YourStudy/?code=",
+         survey_run_sessions$session), 
+         "asfjhKffhzFJH_KFHSHkdfha_zlahgjzFH_FSzjhfSJHzKJSzjhzFHKJDKJSFbbchdfh"); 
+      FALSE
+      ```
 
 Of course you don't have to use Clickatell. Install the [formr R package](https://github.com/rubenarslan/formr/) and experiment with the other providers and look up how to use them with `?text_message_twilio()` or `?text_message_massenversand()`. You can also examine the code to see how such a text message providers is called using R and maybe adapt it to your own needs. Below you can see a sample script for Clickatell.
 
