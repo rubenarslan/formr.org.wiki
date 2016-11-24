@@ -33,11 +33,11 @@ To send a text message via formr using Clickatell, follow these steps:
       go there", if it returns false it understands "done there, go on here". The R function of course returns true
       on success, false on failure (and the `!` inverts that).
 
-5. Change "49163777848484" to the variable, that contains the numbers of your participants, e.g. contact$mobile. You can also start with changing it to your own number to try if your module works. Either way, this is where you define who receives your message.
+5. Change "49163777848484" to the variable, that contains the numbers of your participants, e.g. contact$mobile. You can also start with changing it to your own number to try if your SMS-module works. Either way, this is where you define who receives your message.
 
 6. "Your_Provider_Token" is the token we created in step 2.
 
-7. Your final External module should look like this:
+7. Your final SMS-module could look similar to this:
 
       ```r
       text_message_clickatell(contact$mobile, 
