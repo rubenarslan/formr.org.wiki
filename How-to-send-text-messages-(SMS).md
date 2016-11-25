@@ -49,6 +49,10 @@ To send a text message via formr using Clickatell, follow these steps:
 
 Of course you don't have to use Clickatell. Install the [formr R package](https://github.com/rubenarslan/formr/) and experiment with the other providers and look up how to use them with `?text_message_twilio()` or `?text_message_massenversand()`. You can also examine the code to see how such a text message providers is called using R and maybe adapt it to your own needs. Below you can see a sample script for Clickatell.
 
+### Little problems
+If you want to use "special" (e.g. üäö, not in the [GSM character set](http://en.wikipedia.org/wiki/GSM_03.38#GSM_7-bit_default_alphabet_and_extension_table_of_3GPP_TS_23.038_.2F_GSM_03.38
+)) characters, Clickatell will make things difficult for you. You can use UTF-8, but then a text can have only 70 characters. It's technically possible in principle to get 160 characters and send regional characters, but Clickatell doesn't do that. 
+
 ## Clickatell
 
 ```r
