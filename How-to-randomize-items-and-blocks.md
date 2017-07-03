@@ -44,7 +44,7 @@ Here, items 1-4 will be displayed in order within two randomly presented blocks.
 
 ### 3. Randomizing items within ordered blocks
 
-The following items will be displayed across two pages. Block A will be displayed first, with `item_1` and `item_2` displayed first, with a submit button displayed below them (instructions could also be placed at the beginning of the page in a similar fashion).
+The following items will be displayed across two pages. Block A will be displayed first, with `item_1` and `item_2` displayed in random order and a submit button displayed below them (instructions could also be placed at the beginning of the page in a similar fashion).
 
 | name    | block_order | item_order |
 |---------|-------------|------------|
