@@ -17,3 +17,4 @@ Frequently asked questions answered here.
 - [How to integrate formr with SoSciSurvey](https://github.com/rubenarslan/formr.org/wiki/How-to-combine-formr-with-surveys-from-SoSci-survey)
 - [How to embed videos in your formr survey](https://github.com/rubenarslan/formr.org/wiki/How-to-embed-videos-in-your-formr-surveys)
 - [How to randomize items and blocks](https://github.com/rubenarslan/formr.org/wiki/How-to-randomize-items-and-blocks)
+- [How to use formr with Amazon Mechanical Turk](https://github.com/rubenarslan/formr.org/wiki/How-to-use-formr-with-mturk)
