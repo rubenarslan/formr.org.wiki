@@ -24,5 +24,25 @@ There are a few niceties to using R (e.g. auto-aggregation of scales and computa
 
 This is a very general error message. It means something went wrong while executing R code, that you, the study's creator, have written. You can use R code in many places including showifs, values, labels and in many places in the run (e.g. feedback, emails etc.). This error message is not very helpful in finding and fixing the bug. If you see it yourself, you're probably not logged in into your admin account and not using a test code. If you set the session you're in to test mode, you'll get a more informative error message. For security reasons we don't show this informative error messages to anyone. If your users see this error message, they hopefully copied the time the error occurred as well. Using this information, we can find out why they saw this error.
 
+
 #### Is it possible to create blank rating buttons (without numbers on them)?
 It's possible, just add the class `blank_button` in the class column for the respective item.
+
+
+#### Is it possible to show participants how they answered the same item earlier in the run?
+
+If you are using skip-backward modules in your study, participants probably have to answer some questions multiple times. In some cases you might want to show them their previously selected option (e.g., if you want participants to indicate their current feelings compared to the feelings they had the day before). 
+
+You can simply do this by adding `sticky` to the value column of your recurring item. This special value highlights the last chosen value and automatically sets the last chosen value as the default answer. This default can be overwritten if your participants choose to pick another option. But if your participants decide to not answer this item, the last picked option is stored and your participants can go on with the study (even if the item is mandatory!).
+This might be problematic in some cases because not changing the default value means less work for your participants (and you can get the wrong impression that the value of the item did not change over time when in fact that was just the easiest way to answer your question). 
+
+To circumvent this problem, you can add the following javascript code to your run 
+(Run - Configuration - Settings - JS):
+
+` webshim.ready('DOM forms forms-ext dom-extend', function () {
+    window.setTimeout(function() {
+    $(":checked").prop("checked", false);
+    }, 10);
+}); `
+
+This will keep the old option highlighted, but requires your participants to click it again to confirm and will show an error if the item is mandatory and not filled out.
