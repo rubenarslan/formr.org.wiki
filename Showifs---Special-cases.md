@@ -20,3 +20,19 @@ In your item-sheet, it should look like this:
 ![](https://cloud.githubusercontent.com/assets/7149879/15396697/7de60784-1ddd-11e6-81eb-bc46cbae2935.png)
 
 
+
+## I want an item to be displayed only if a specific answer was NOT chosen in a preceding item
+
+Aim: You first ask a question and a second follow-up question is only displayed if a specific answer (to the first question) was NOT chosen. 
+
+If you ask both questions on the same page (there is no submit-button between your first and your second item), you cannot use R code, but need javascript.
+Include the following in the showif column of your second item:
+
+`! (String(NAME_OF_YOUR_FIRST_ITEM).indexOf("NUMBER_OF_ANSWER") > -1) //js_only`
+
+Example: 
+The first item (name = live_with_whom) asks with whom participants live (choices are for example 1=children, 2=partner, 3=alone, 4=parents). Only if participants indicate they do not currently live with their parents (i.e. they do not pick choice 4 = parents), you also want to show a second item, e.g., when they moved out of their parents' home. 
+In this case, include the following in the showif column of your second item:
+`! (String(live_with_whom).indexOf("4") > -1) //js_only`
+
+
