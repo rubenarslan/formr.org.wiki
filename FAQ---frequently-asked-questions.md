@@ -50,11 +50,12 @@ This will keep the old option highlighted, but requires your participants to cli
 
 #### I want the cursor to proceed to the next item right after participants answered it. How is this possible?
 
-This is currently not a option in formr, but you can use javascript to solve this and similar problems. 
+This is currently not a option in formr, but you can use Javascript to solve this and similar problems. 
 
 Just include the following in your run (Run - Configuration - Settings - JS):
 
-` $(function () {
+```javascript
+$(function () {
     $("input[type=TYPE_OF_YOUR_ITEM]").keyup(function () {
         name_parts = this.name.split('_')
         next_one = ++name_parts[1]
@@ -62,7 +63,8 @@ Just include the following in your run (Run - Configuration - Settings - JS):
             $(document.forms[0].elements[ name_parts[0] + "_" + next_one ]).focus();
         }
     });
-}); `
+});
+```
 
 
 Note: This script works on the assumption that the item names are named *item_number* and that the numbers are consecutive (e.g. task_1, task_2, task_3...). 
@@ -72,7 +74,8 @@ Example:
 
 If you have multiple items __of the type `text`__ and want want the cursor to proceed to the next item after __two letters__ are typed in (e.g., ah, jf, hd, ög), use the following.
 
-` $(function () {
+```javascript
+$(function () {
     $("input[type=text]").keyup(function () {
         name_parts = this.name.split('_')
         next_one = ++name_parts[1]
@@ -80,6 +83,6 @@ If you have multiple items __of the type `text`__ and want want the cursor to pr
             $(document.forms[0].elements[ name_parts[0] + "_" + next_one ]).focus();
         }
     });
-}); `
-
+});
+```
 
