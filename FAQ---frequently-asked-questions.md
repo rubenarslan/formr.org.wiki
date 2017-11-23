@@ -104,3 +104,15 @@ You can further customize this e.g. make an exception for a specific survey:
 .progress-container {display:none;} /* no progress bar in general*/
 .run_position_NUMBER .progress-container  {display: initial !important;} /* display progress bar for this specific position (e.g., .run_position_50) in the run*/
 ```
+
+#### How can I change the header image?
+To upload a header image, first upload the image in your run (Run - Configuration - Upload Files) and afterwards copy the link (see Download/view) and paste it to Run - Configuration - Settings - General - Header image.
+
+You can then use CSS to change how the header image is displayed e.g. its size and alignment:
+
+```css
+.run-container .run_content_header img {
+max-width: 30%; /* reduce to 30 percent of the width*/
+height: auto; 
+float: right;} /* align right*/
+```
