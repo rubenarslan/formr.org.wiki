@@ -34,9 +34,10 @@ It's possible, just add the class `blank_button` in the class column for the res
 If you are using skip-backward modules in your study, participants probably have to answer some questions multiple times. In some cases you might want to show them their previously selected option (e.g., if you want participants to indicate their current feelings compared to the feelings they had the day before). 
 
 You can simply do this by adding `sticky` to the value column of your recurring item. This special value highlights the last chosen value and automatically sets the last chosen value as the default answer. This default can be overwritten if your participants choose to pick another option. But if your participants decide to not answer this item, the last picked option is stored and your participants can go on with the study (even if the item is mandatory!).
+
 This might be problematic in some cases because not changing the default value means less work for your participants (and you can get the wrong impression that the value of the item did not change over time when in fact that was just the easiest way to answer your question). 
 
-To circumvent this problem, you can add the following javascript code to your run 
+To circumvent this problem, you can add the following javascript code to your run (but note that this __only__ works `_button`-type items).
 (Run - Configuration - Settings - JS):
 
 ```javascript
