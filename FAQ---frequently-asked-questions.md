@@ -89,3 +89,18 @@ $(function () {
 });
 ```
 
+
+#### How can I hide the progress bar in my study?
+
+If you do not want your participants to know how far they progressed in a survey, you can disable the progress bar by including the following in your run (Run - Configuration - Settings - CSS):
+
+```css
+.progress-container {display: none;}
+```
+
+You can further customize this e.g. make an exception for a specific survey:
+
+```css
+.progress-container {display:none;} /* no progress bar in general*/
+.run_position_NUMBER .progress-container  {display: initial !important;} /* display progress bar for this specific position (e.g., .run_position_50) in the run*/
+```
