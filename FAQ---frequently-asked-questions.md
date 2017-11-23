@@ -108,7 +108,7 @@ You can further customize this e.g. make an exception for a specific survey:
 #### How can I change the header image?
 To upload a header image, first upload the image in your run (Run - Configuration - Upload Files) and afterwards copy the link (see Download/view) and paste it to Run - Configuration - Settings - General - Header image.
 
-You can then use CSS to change how the header image is displayed e.g. its size and alignment:
+You can then use CSS to change how the header image is displayed. If you, for example, want to change its size and alignment, you can just include this in your run (Run - Configuration - Settings - CSS) :
 
 ```css
 .run-container .run_content_header img {
