@@ -39,11 +39,13 @@ This might be problematic in some cases because not changing the default value m
 To circumvent this problem, you can add the following javascript code to your run 
 (Run - Configuration - Settings - JS):
 
-` webshim.ready('DOM forms forms-ext dom-extend', function () {
+```javascript
+webshim.ready('DOM forms forms-ext dom-extend', function () {
     window.setTimeout(function() {
     $(":checked").prop("checked", false);
     }, 10);
-}); `
+});
+```
 
 This will keep the old option highlighted, but requires your participants to click it again to confirm and will show an error if the item is mandatory and not filled out.
 
