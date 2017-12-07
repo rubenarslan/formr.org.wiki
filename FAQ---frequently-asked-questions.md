@@ -116,3 +116,21 @@ max-width: 30%; /* reduce to 30 percent of the width*/
 height: auto; 
 float: right;} /* align right*/
 ```
+
+#### Why are my emails 10 minutes delayed?
+If you want your participants to get an e-mail invitation at a specific time (e.g., 2 hours after the last email was sent), you'd include a pause module before an email module in your run.
+
+Your pause module could look like this:
+
+wait __120 mins__ relative to last(survey_unit_sessions[survey_unit_sessions$position == 210,]$created)
+(position 210 is an email module)
+
+However, since the formr cron job currently only runs every 10 minutes, this would lead to the email being sent 130 mins after the last email. To avoid this, reduce the pause by a few minutes.
+
+Example:
+wait __118 mins__ relative to last(survey_unit_sessions[survey_unit_sessions$position == 210,]$created)
+
+
+
+
+
