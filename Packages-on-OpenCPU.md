@@ -19,7 +19,7 @@ install.packages(c("abind", "acepack", "AER", "AICcmodavg", "akima", "alr4", "Am
 "eaf", "editR", "effects", "ellipse", "emdbook", "emmeans", "emoa", 
 "Epi", "estimability", "etm", "expm", "extrafont", "extrafontdb", 
 "fail", "fdrtool", "fields", "fmsb", "FNN", "foreach", "formatR", 
-"formr", "Formula", "futile.logger", "futile.options", "future", 
+"Formula", "futile.logger", "futile.options", "future", 
 "gamm4", "gdata", "gdtools", "gee", "geepack", "genetics", "geosphere", 
 "GGally", "ggalt", "ggeffects", "ggforce", "ggfortify", "ggiraph", 
 "ggmap", "ggplot2", "ggraph", "ggrepel", "ggthemes", "ggvis", 
@@ -83,6 +83,7 @@ install.packages(c("abind", "acepack", "AER", "AICcmodavg", "akima", "alr4", "Am
 "stringr", "survival", "sys", "tcltk", "tibble", "tools", "unix", 
 "utf8", "utils", "webutils", "whisker", "withr", "yaml", "zip"
 ))
+devtools::install_github("rubenarslan/formr")
 ```
 
 There is a [bug in OpenCPU](https://github.com/opencpu/opencpu/issues/291) where we can get an "unloading error"
