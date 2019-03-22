@@ -90,9 +90,43 @@ There is a [bug in OpenCPU](https://github.com/opencpu/opencpu/issues/291) where
 when updating packages that are part of the core OpenCPU set.
 Therefore, we should always run the following to remove dupes.
 
+## An old package could hide in any library
+
 ```r
-ocpubasics = names(installed.packages(lib.loc ="/usr/lib/opencpu/library")[,1])
-userpkgs = names(installed.packages(lib.loc="/usr/local/lib/R/site-library")[,1])
-(dupe_pkgs = userpkgs[ userpkgs %in% ocpubasics])
-remove.packages(dupe_pkgs, lib="/usr/local/lib/R/site-library")
+.libPaths(c( "/usr/local/lib/opencpu/site-library", 
+						 "/usr/local/lib/R/site-library",
+						 "/usr/lib/R/site-library",
+						 "/usr/lib/R/library",   
+						"/usr/lib/opencpu/library"  ))
+```
+
+## Get a list of duplicated packages
+
+```r
+library(tidyverse)
+pkgs <- installed.packages()
+pkgs <- as.data.frame(pkgs)
+
+dupes <- pkgs %>% select(Package, Version, LibPath) %>% 
+	group_by(Package) %>% 
+	filter(n_distinct(Version, na.rm = TRUE) > 1) 
+```
+
+## Check which version is installed in which library
+
+```r
+dupes %>% 
+	spread(LibPath, Version) %>% 
+	knitr::kable()
+```
+
+
+## Remove any duplicates which older versions
+```r
+dupes %>% 
+	group_by(Package) %>% 
+	arrange(desc(Version)) %>% 
+	filter(Version != first(Version)) %>% 
+	purrr::pmap(~ remove.packages(..1, ..3))
+	filter(Version != max(Version))
 ```
