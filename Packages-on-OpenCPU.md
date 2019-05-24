@@ -128,5 +128,4 @@ dupes %>%
 	arrange(desc(Version)) %>% 
 	filter(Version != first(Version)) %>% 
 	purrr::pmap(~ remove.packages(..1, ..3))
-	filter(Version != max(Version))
 ```
