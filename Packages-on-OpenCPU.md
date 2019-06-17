@@ -4,7 +4,7 @@ http://opencpu2.psych.bio.uni-goettingen.de/ocpu/library/
 Currently, a way to set up packages might be to run:
 
 ```r
-install.packages(c("abind", "acepack", "AER", "AICcmodavg", "akima", "alr4", "Amelia", 
+install.packages(Ncpus = 4, pkgs = c("abind", "acepack", "AER", "AICcmodavg", "akima", "alr4", "Amelia", 
 "ape", "aplpack", "arm", "ascii", "ash", "backports", "BatchExperiments", 
 "BatchJobs", "BayesFactor", "bayesplot", "BB", "BBmisc", "bbmle", 
 "bdsmatrix", "BH", "BiasedUrn", "bindr", "bindrcpp", "bit", "bit64", 
