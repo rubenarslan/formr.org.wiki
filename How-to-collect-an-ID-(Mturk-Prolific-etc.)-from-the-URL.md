@@ -14,8 +14,19 @@ https://get_id_from_link.formr.org/?code=MYWORKERID1020 on the other hand should
 If you name your survey `get_id_from_link` and the item `code` as in the example, you can access this code through R in the study. You might want that for the next step.
 
 ### Send them back
-If you want to send people back to the participant pool provider, you can add an External unit at the end of the run with the following syntax:
+
+Some survey providers want users to come back to "complete" the study.
+
+You can do this by adding an external unit with the completion link, like so
+
+```
+https://app.prolific.ac/submissions/complete?cc=I2PWSFRG
+```
+
+(Substituting whatever link they want to use).
+
+Other providers may need you to additionally add the participant ID to the URL. To attach it to the email, you can add an External unit at the end of the run with the following syntax:
 
 ```r
-paste0("https://app.prolific.ac/submissions/complete?cc=", get_id_as_url$code)
+paste0("https://surveyprovider.com?code=", get_id_as_url$code)
 ```
