@@ -8,11 +8,13 @@ For an mc_multiple (or select_multiple, or any item that allows multiple respons
 
 If you want to show an item only for a specific combo do `item == "4, 7"`
 
-If you want 4 and 7 both to be checked, but others are allowed too, it's more complicated
+If you want 4 and 7 both to be checked, but others are allowed too, it's a little more complicated
 
-`item %contains% "4" | item %contains% "7"`
+`item %contains_word% "4" | item %contains_word% "7"`
 
 Or if you simply want one to be checked
 
-`item %contains% "4"` (but be careful if your possible values go up to 14).
+`item %contains_word% "4"` 
+
+You need to use `%contains_word%` instead of simply %contains% so that the showif triggers for "4" but does not trigger for "14".
 
