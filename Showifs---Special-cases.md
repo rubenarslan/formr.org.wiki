@@ -35,4 +35,14 @@ The first item (name = live_with_whom) asks with whom participants live (choices
 In this case, include the following in the showif column of your second item:
 `! (String(live_with_whom).indexOf("4") > -1) //js_only`
 
+## Refer to data from previous surveys and this survey in one showif
+Because of formr's privacy model, data from previous surveys and previous survey pages is never directly re-exposed to the user/browser. This means that showifs that are supposed to trigger immediately on the same page but refer to previous answers on the same page AND in previous surveys are more complicated to set up. What you need are items of type hidden. They allow you to deliberately expose data from previous surveys (be careful when you do this). Here's an example.
 
+We assume that a question about relationships was answered in a demographics questionnaire.
+
+| type   | name | label | value | showif |
+| ----  | ----- | ------ | ---- | showif |
+| hidden | mom_alive |  | demographics$mom_alive |   |
+| check | conflict | Did you have a conflict with someone today? |  |  |
+| check | conflict_mom | Did you have a conflict with your mom today? | | mom_alive == 1 & conflict == 1 |
+| check | conflict_others | Did you have a conflict with a friend today? | | conflict == 1 |
