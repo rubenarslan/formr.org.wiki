@@ -10,6 +10,7 @@ Frequently asked questions answered here.
 - [create a simple survey study](https://github.com/rubenarslan/formr.org/wiki/How-to-create-simple-survey-study)
 - [adapt question texts to e.g. the participant's sex and relationship status](https://github.com/rubenarslan/formr.org/wiki/How-to-adapt-question-texts-to-e.g.-the-participant's-sex-and-relationship-status)
      - [showifs with mc_multiple or select_multiple](https://github.com/rubenarslan/formr.org/wiki/How-to-use-showif-with-mc_multiple-(or-select_multiple))
+     - [showif special cases](https://github.com/rubenarslan/formr.org/wiki/Showifs---Special-cases)
 - [create feedback](https://github.com/rubenarslan/formr.org/wiki/How-to-create-feedback)
     - a worked example for [Big 5 Feedback](https://github.com/rubenarslan/formr.org/wiki/Big-5-Feedback)
 - [embed videos in your formr survey](https://github.com/rubenarslan/formr.org/wiki/How-to-embed-videos-in-your-formr-surveys)
