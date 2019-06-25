@@ -41,7 +41,7 @@ Because of formr's privacy model, data from previous surveys and previous survey
 We assume that a question about relationships was answered in a demographics questionnaire.
 
 | type   | name | label | value | showif |
-| ----  | ----- | ------ | ---- | showif |
+| ----  | ----- | ------ | ---- | ------ |
 | hidden | mom_alive |  | demographics$mom_alive |   |
 | check | conflict | Did you have a conflict with someone today? |  |  |
 | check | conflict_mom | Did you have a conflict with your mom today? | | mom_alive == 1 & conflict == 1 |
