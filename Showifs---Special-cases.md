@@ -46,3 +46,15 @@ We assume that a question about relationships was answered in a demographics que
 | check | conflict | Did you have a conflict with someone today? |  |  |
 | check | conflict_mom | Did you have a conflict with your mom today? | | mom_alive == 1 & conflict == 1 |
 | check | conflict_others | Did you have a conflict with a friend today? | | conflict == 1 |
+
+Caution! You have to define hidden items new after each submit, if you want to use them there too. Furthermore, if you want to combine current survey's answers before the submit button and after, you have to define also hidden items for these previous current survey items. Here's an example (survey is called "sociodemographic").
+
+| type   | name | label | value | showif |
+| ----  | ----- | ------ | ---- | ------ |
+| hidden | mom_alive |  | demographics$mom_alive |   |
+| check | conflict | Did you have a conflict with someone today? |  |  |
+| check | conflict_mom | Did you have a conflict with your mom today? | | mom_alive == 1 & conflict == 1 |
+| submit | submit_1 | Go on | | | 
+| hidden | mom_alive2 |  | demographics$mom_alive |   |
+| hidden | conflict2 |  | sociodemographic$conflict |   |
+| check | conflict_mom2 | Did you have a conflict with your mum yesterday too? | | mom_alive2 == 1 & conflict2 == 1 |
