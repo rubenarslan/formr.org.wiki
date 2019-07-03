@@ -1,6 +1,6 @@
 ### How to…
 
-#####… generate and plot Feedback (under construction)
+##### …generate and plot Feedback (under construction)
 If you want to generate Feedback that gives your participants an impression of how they scored, you need the program (R) to identify and aggregate the intended scales of items. There are certain conventions that make this step as easy as possible. 
 
 #### Naming the items
