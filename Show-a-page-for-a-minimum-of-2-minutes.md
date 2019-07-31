@@ -25,26 +25,6 @@ The following pause does just that.
 }
 ```
 
-
-
-```json
-{
-    "units": [
-        {
-            "type": "Pause",
-            "description": "",
-            "position": 10,
-            "special": "",
-            "wait_until_time": "",
-            "wait_until_date": "",
-            "wait_minutes": 2,
-            "relative_to": "",
-            "body": "Wait 2 minutes.\r\n\r\n<a id=\"go_on_button\" style=\"visibility:hidden;\" class=\"btn\" href=\"\/\">Go on<\/a>\r\n\r\n<script>\r\nwindow.setTimeout(function() {\r\n    $(\"#go_on_button\").css(\"visibility\", \"visible\");\r\n},  2 * 60 * 1000);\r\n<\/script>"
-        }
-    ]
-}
-```
-
 Or maybe you want to continue automatically after two minutes? You can do so using the following snippet:
 
 ```json
