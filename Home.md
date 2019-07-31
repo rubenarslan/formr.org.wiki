@@ -11,14 +11,16 @@ Frequently asked questions answered here.
 - [adapt question texts to e.g. the participant's sex and relationship status](https://github.com/rubenarslan/formr.org/wiki/How-to-adapt-question-texts-to-e.g.-the-participant's-sex-and-relationship-status)
      - [showifs with mc_multiple or select_multiple](https://github.com/rubenarslan/formr.org/wiki/How-to-use-showif-with-mc_multiple-(or-select_multiple))
      - [showif special cases](https://github.com/rubenarslan/formr.org/wiki/Showifs---Special-cases)
-- [create feedback](https://github.com/rubenarslan/formr.org/wiki/How-to-create-feedback)
-    - a worked example for [Big 5 Feedback](https://github.com/rubenarslan/formr.org/wiki/Big-5-Feedback)
 - [embed videos in your formr survey](https://github.com/rubenarslan/formr.org/wiki/How-to-embed-videos-in-your-formr-surveys)
 - [randomize items and blocks](https://github.com/rubenarslan/formr.org/wiki/How-to-randomize-items-and-blocks)
 
 ### Peer ratings
 - [How to generate a link to another study](https://github.com/rubenarslan/formr.org/wiki/How-to-generate-a-link-to-another-study-(focal-peer-studies))
 
+### Feedback
+- [create feedback](https://github.com/rubenarslan/formr.org/wiki/How-to-create-feedback)
+    - a worked example for [Big 5 Feedback](https://github.com/rubenarslan/formr.org/wiki/Big-5-Feedback)
+- [Show a (feedback) page for at least two minutes](https://github.com/rubenarslan/formr.org/wiki/Show-a-page-for-a-minimum-of-2-minutes)
 
 ### Experience sampling and diaries
 - [Create a simple diary study](https://github.com/rubenarslan/formr.org/wiki/How-to-create-a-simple-diary-study)
