@@ -16,7 +16,7 @@ Or if you simply want one to be checked
 
 `item %contains_word% "4"` 
 
-You need to use `%contains_word%` instead of simply %contains% so that the showif triggers for "4" but does not trigger for "14".
+You need to use `%contains_word%` instead of simply `%contains%` so that the showif triggers for "4" but does not trigger for "14".
 
 
 [Example table](https://docs.google.com/spreadsheets/d/1AE2mPUtsEISHlWqRggBJpIiVho8nzdCybgQ1ozyUCVs/edit#gid=0)
