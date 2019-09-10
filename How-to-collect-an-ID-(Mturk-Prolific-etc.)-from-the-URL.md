@@ -1,6 +1,9 @@
 Often, you'll want to connect a formr survey to a participant pool such as Prolific Academic or Amazon MTurk.
 For many of these platforms, users have worker ids. They can enter these by hand, but it is an error-prone process.
 Preferably, they get a customised link that will include their worker id, so that formr stores it automatically.
+For prolific, you need to specify sending the Prolific ID with the link when setting up your survey there. The option is hidden in the advanced settings of the "study link" block (see screenshot):
+
+![screenshot prolific](https://formr.org/assets/tmp/admin/qr_2GykU_Nd6MIzLi6q8p2AvxsqDzZny5JJdpyofmED4.png?v1568122454)
 
 ## Here's how.
 ### Receive people
