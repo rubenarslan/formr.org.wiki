@@ -42,3 +42,12 @@ Go to the video on ted.com and simply click on the „Embed“ button beneath th
 #### Example: 
 
 ![](https://68.media.tumblr.com/53164afb97a3dd7cf18aa7ac148bd90a/tumblr_or8go4vZDS1wrc0q0o3_500.jpg)
+
+## **Personally Hosted**
+If you have a direct link (URL) to a video file, perhaps that you have hosted on your own web server or a service such as Amazon S3, you can display it using the [HTML5 video tag](https://www.w3schools.com/html/html5_video.asp) in the "label" column. Note that only MP4 is currently supported by all major web browsers .
+```
+<video width="720" height="540" controls>
+  <source src="https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4" type="video/mp4">
+  Playback error.
+</video>
+```
