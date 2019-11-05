@@ -3,7 +3,7 @@ http://opencpu2.psych.bio.uni-goettingen.de/ocpu/library/
 
 # Dependencies
 
-Some of the following packages have apt-dependencies. At least the following packages are needed minimum one of the following R packages:
+Some of the following packages have apt-dependencies. At least the following packages are needed minimum by one of the following R packages:
 
 ```
 apt-get install build-essential gfortran libapparmor-dev libapparmor-dev libboost-all-dev libcairo2-dev \
