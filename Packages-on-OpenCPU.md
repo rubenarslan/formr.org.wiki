@@ -5,7 +5,12 @@ http://opencpu2.psych.bio.uni-goettingen.de/ocpu/library/
 
 Some of the following packages have apt-dependencies. At least the following packages are needed minimum one of the following R packages:
 
-`apt-get install build-essential gfortran libapparmor-dev libapparmor-dev libboost-all-dev libcairo2-dev libcurl4-gnutls-dev libfontconfig1-dev libgfortran-7-dev libgsl-dev libjpeg-dev liblapack-dev libmariadbclient-dev libpng-config libproj-dev libsodium-dev libsodium-dev libssl-dev libudunits2-dev libxml2-dev mesa-common-dev`
+```
+apt-get install build-essential gfortran libapparmor-dev libapparmor-dev libboost-all-dev libcairo2-dev \
+ libcurl4-gnutls-dev libfontconfig1-dev libgfortran-7-dev libgsl-dev libjpeg-dev liblapack-dev \
+ libmariadbclient-dev libpng-config libproj-dev libsodium-dev libsodium-dev libssl-dev libudunits2-dev \
+ libxml2-dev mesa-common-dev
+```
 
 # List of Packages
 
