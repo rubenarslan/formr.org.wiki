@@ -8,8 +8,9 @@ Some of the following packages have apt-dependencies. At least the following pac
 ```
 apt-get install build-essential gfortran libapparmor-dev libboost-all-dev \
  libcairo2-dev libcurl4-gnutls-dev libfontconfig1-dev libgfortran-7-dev \
- libgsl-dev libjpeg-dev liblapack-dev libmariadbclient-dev libpng-config \
- libproj-dev libsodium-dev libssl-dev  libudunits2-dev libxml2-dev mesa-common-dev
+ libgsl-dev libjpeg-dev liblapack-dev libmariadbclient-dev libpng-dev \
+ libproj-dev libsodium-dev libssl-dev  libudunits2-dev libxml2-dev mesa-common-dev \
+ libglu1-mesa-dev
 ```
 
 # List of Packages
