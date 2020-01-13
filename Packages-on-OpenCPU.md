@@ -1,5 +1,5 @@
 To get an up-to-date list of packages on OpenCPU, look at
-http://opencpu2.psych.bio.uni-goettingen.de/ocpu/library/
+http://opencpu.psych.bio.uni-goettingen.de/ocpu/library/
 
 # Dependencies
 
