@@ -1,7 +1,11 @@
+## For researchers
 To get an up-to-date list of packages on OpenCPU, look at
-http://opencpu.psych.bio.uni-goettingen.de/ocpu/library/
+https://r-packages.formr.org/
 
-# Dependencies
+## For maintainers
+Here's some information for people who maintain an OpenCPU instance.
+
+### Dependencies
 
 Some of the following packages have apt-dependencies. At least the following packages are needed minimum by one of the following R packages:
 
@@ -13,7 +17,7 @@ apt-get install build-essential gfortran libapparmor-dev libboost-all-dev \
  libglu1-mesa-dev pandoc
 ```
 
-# List of Packages
+### List of Packages
 
 Currently, a way to set up packages might be to run:
 
