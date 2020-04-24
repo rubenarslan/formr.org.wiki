@@ -1,6 +1,6 @@
-###How to...
+### How to...
 
-#####...generate a link to another study (e.g. for peer ratings)
+##### ...generate a link to another study (e.g. for peer ratings)
 If you want to connect two runs in one study you have to generate a link that leads your participants from run1 to run2. In the following case we want to connect a self-rating(1) with a peer-report(2). 
 
 (1) Self-report: <br>
