@@ -1,15 +1,15 @@
-Often, you have downloaded data from a survey where the responses now only have a numeric coding.
+You may have data from a survey where the responses now only have a numeric coding.
 
-For example, you may have asked participants questions like "What degree do you study for?", and given them response options like "bachelor's degree", "master's degree", "doctoral degree", and "other". However, in your data this now only shows up with a numeric coding.
+For example, you may have questions like "What degree do you study for?", with response options like "bachelor's degree", "master's degree", "doctoral degree", and "other" where the answers are now shown as 1, 2, 3, and 4.
 This is useful for some purposes, but not for others.
 
-If you downloaded your data using the `formr` package, then it is easy to replace your numeric coding with the choice labels, because these labels are included in the data object you downloaded.
-
+If you downloaded your data using the `formr` package it is easy to replace your numeric coding with the choice labels. 
+That's because the labels are included in the data object you downloaded.
 You can switch to the choice labels using the `formr::choice_label_for_values` function.
 
 ## Replacing numeric values with choice labels for a single column
-Imagine I have a column named **degree_studied** with the responses to the question "What degree do you study for?".
-I can replace the numeric values in this column with the choice labels like so:
+Imagine you have a column named **degree_studied** with the responses to the question "What degree do you study for?".
+Replace the numeric values in this column with the choice labels like so:
 
 ```
 library(tidyverse)
@@ -22,16 +22,16 @@ survey_data %>%
 ```
 
 ## Replacing numeric values with choice labels for multiple columns
-Imagine I have three consecutive columns, **degree_studied**, **current_job**, **annual_income** and want to do this for all three.
+Imagine your have three consecutive columns, **degree_studied**, **current_job**, **annual_income** and want to replace the numeric coding with the choice labels for all three.
 
-You can do this like so:
+Do this like so:
 
 ```
 survey_data %>%
   mutate(across(c(degree_studied, current_job, annual_income), ~ choice_labels_for_values(survey_data, cur_column())))
 ```
 
-Or, because the columns you want to replace are all next to each other:
+Or, when the columns you want to replace are next to each other:
 
 ```
 survey_data %>%
