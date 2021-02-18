@@ -14,6 +14,7 @@ Frequently asked questions answered here.
 - [embed videos in your formr survey](https://github.com/rubenarslan/formr.org/wiki/How-to-embed-videos-in-your-formr-surveys)
 - [randomize items and blocks](https://github.com/rubenarslan/formr.org/wiki/How-to-randomize-items-and-blocks)
 - [download and import your data into R](https://github.com/rubenarslan/formr.org/wiki/Import-your-data-to-R-using-the-%60formr%60-package)
+     - [replace numeric coding with the original choice labels](https://github.com/rubenarslan/formr.org/wiki/Replace-numeric-coding-with-choice-labels-in-your-data) 
 
 ### Peer ratings
 - [How to generate a link to another study](https://github.com/rubenarslan/formr.org/wiki/How-to-generate-a-link-to-another-study-(focal-peer-studies))
