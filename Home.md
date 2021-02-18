@@ -13,6 +13,7 @@ Frequently asked questions answered here.
      - [showif special cases](https://github.com/rubenarslan/formr.org/wiki/Showifs---Special-cases)
 - [embed videos in your formr survey](https://github.com/rubenarslan/formr.org/wiki/How-to-embed-videos-in-your-formr-surveys)
 - [randomize items and blocks](https://github.com/rubenarslan/formr.org/wiki/How-to-randomize-items-and-blocks)
+- [download and import your data to R](https://github.com/rubenarslan/formr.org/wiki/Import-your-data-to-R-using-the-%60formr%60-package)
 
 ### Peer ratings
 - [How to generate a link to another study](https://github.com/rubenarslan/formr.org/wiki/How-to-generate-a-link-to-another-study-(focal-peer-studies))
