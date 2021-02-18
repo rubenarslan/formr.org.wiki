@@ -3,7 +3,7 @@ You may have data from a survey where the responses now only have a numeric codi
 For example, you may have questions like "What degree do you study for?", with response options like "bachelor's degree", "master's degree", "doctoral degree", and "other" where the answers are now shown as 1, 2, 3, and 4.
 This is useful for some purposes, but not for others.
 
-If you (downloaded your data using the `formr` R package](https://github.com/rubenarslan/formr.org/wiki/Import-your-data-to-R-using-the-%60formr%60-package) it is easy to replace your numeric coding with the choice labels. 
+If you [downloaded your data using the `formr` R package](https://github.com/rubenarslan/formr.org/wiki/Import-your-data-to-R-using-the-%60formr%60-package) it is easy to replace your numeric coding with the choice labels. 
 That's because the labels are included in the data object you downloaded.
 You can switch to the choice labels using the `formr::choice_label_for_values` function.
 
