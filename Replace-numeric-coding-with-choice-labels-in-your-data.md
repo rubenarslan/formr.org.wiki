@@ -28,13 +28,13 @@ Do this like so:
 
 ```
 survey_data %>%
-  mutate(across(c(degree_studied, current_job, annual_income), ~ choice_labels_for_values(survey_data, cur_column())))
+  mutate(across(c(degree_studied, current_job, annual_income), ~choice_labels_for_values(survey_data, cur_column())))
 ```
 
 Or, when the columns you want to replace are next to each other:
 
 ```
 survey_data %>%
-  mutate(across(c(degree_studied:annual_income), ~ choice_labels_for_values(survey_data, cur_column())))
+  mutate(across(c(degree_studied:annual_income), ~choice_labels_for_values(survey_data, cur_column())))
 ```
 
