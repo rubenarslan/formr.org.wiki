@@ -32,22 +32,31 @@ formr::formr_connect(credentials$email,
 credentials$password)
 
 survey_data <- formr::formr_raw_results("survey_name")
+
+# or do this to include question labels and 
+# automatically reverse-score items whose name ends in "R":
+survey_data_w_full_info <- form::formr_results("survey_name")
 ```
 
 "survey_name" here is whatever you have named your survey on **formr.org**, i.e. the name you see in big letters in the top left, to the left of 'Survey ID:'.
 
 ## Step 4: Store your data
-The advantage of downloading with the `formr` package instead of clicking 'export results' on formr.org is that the object you download includes e.g. the labels for your response options.
+You might just store the data into a CSV:
+
+```
+write.csv(survey_data, "survey_data.csv")
+```
+
+However, one of the advantages of downloading with the `formr` package instead of clicking 'export results' on formr.org is that the object you download with the `formr::formr_results` function includes e.g. the labels for your response options.
 
 That is, you might have data where responses to "what degree do you study for" are now numeric, and e.g. a '2' means 'undergraduate degree'.
 If you export a CSV from formr.org, this information is dropped. 
-However, it is preserved in the object that you download with `formr`.
 
-Therefore, instead of storing your data as a CSV, you may want to store it at first as an R object like so:
+Therefore, instead of storing your data as a CSV, you may want to store itas an R object like so:
 
 ```
-saveRDS(survey_data, "survey_data.RDS")
-# read in with readRDS("survey_data.RDS")
+saveRDS(survey_data_w_full_info, "survey_data_full.RDS")
+# read in with readRDS("survey_data_full.RDS")
 ```
 
 
