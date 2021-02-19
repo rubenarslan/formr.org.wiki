@@ -31,7 +31,7 @@ source(".passwords.R")
 formr::formr_connect(credentials$email,
 credentials$password)
 
-survey_data <- formr::formr_results("survey_name")
+survey_data <- formr::formr_raw_results("survey_name")
 ```
 
 "survey_name" here is whatever you have named your survey on **formr.org**, i.e. the name you see in big letters in the top left, to the left of 'Survey ID:'.
