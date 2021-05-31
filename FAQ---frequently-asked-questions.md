@@ -1,5 +1,32 @@
 Some of these questions may have only been asked once :smile: 
 
+## Common error messages
+
+### "There was a problem dynamically evaluating a value using openCPU."
+This error message does not indicate a specific error. It is just a generalist message that will be shown to __real__ participants if an error occurs in the R code somewhere in the study. Please do not post a question with only this error message to the Google Group, as it will be almost impossible to tell what's wrong.
+
+Instead, reproduce the error using a test session. Either click "Test run" in the left-hand side menu in the run, or, if it would be complicated to recreate the steps that led to the error, you can toggle "testing status" in the "user overview". Select the participant who had the error, click the little heart, so that it turns into a stethoscope. Then, click the little spy to enter the study as this participant. You should now get a more informative error message.
+
+### Unparsable argument
+This error message really just means that you have a syntax error somewhere in an R statement. Formr's R engine OpenCPU will not even try to execute such a command. This can make the source of the error hard to find. Common sources are
+
+- unmatched parentheses and brackets such as `{[(` (e.g., `head(survey["variable"` instead of `head(survey["variable"])`
+- unmatched quotation marks (e.g.,  `head(survey["variable])` instead of `head(survey["variable"])`
+
+The detailed error message in formr will only help you narrow down whether the error is somewhere in the value or showif column, or in one of the label columns.
+
+Instead of looking through your code line-by-line, you can also download a reproducible file of the offending code chunk. If you open that file in RStudio, it might become easier to find the problem, because RStudio has several powerful features to highlight syntax errors (e.g., unmatched parentheses show on the left-hand side as red markers).
+
+### Unexpected result, but no error message
+Not every error is a coding error. If you don't get the result you expect, common errors on the human side are
+
+- not considering missing values
+- simple typos (e.g., writing `!=` when you meant `==`).
+
+If you are using "Test run", you can still display helpful debugging information and get a reproducible code chunk by clicking the little magnifying glass in the bar at the bottom. This will help you resolve the problem. 
+
+In the rare case that you get an unexpected result on formr, but when you try to reproduce it locally, it works, it might be due to a version mismatch in R or in certain packages. 
+
 ## How do I make a Likert-scale?
 
 There's a number of ways, but the most popular one is to write `rating_button 5` in the type column and put the lower pole in the choice1, the upper pole in the choice2 column. That way you'll see the choice1 and the choice2 text, and in between 5 buttons.
