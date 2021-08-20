@@ -22,19 +22,10 @@ survey_data %>%
 ```
 
 ## Replacing numeric values with choice labels for multiple columns
-Imagine your have three consecutive columns, **degree_studied**, **current_job**, **annual_income** and want to replace the numeric coding with the choice labels for all three.
-
-Do this like so:
+To replace numeric values with choice labels for all labelled columns, install and load the [haven](https://haven.tidyverse.org) package (which includes the function `is.labelled` to tell us whether a column is labelled).
 
 ```
+library(haven)
 survey_data %>%
-  mutate(across(c(degree_studied, current_job, annual_income), ~choice_labels_for_values(survey_data, cur_column())))
+  mutate(across(where(is.labelled), ~choice_labels_for_values(survey_data, cur_column())))
 ```
-
-Or, when the columns you want to replace are next to each other:
-
-```
-survey_data %>%
-  mutate(across(c(degree_studied:annual_income), ~choice_labels_for_values(survey_data, cur_column())))
-```
-
