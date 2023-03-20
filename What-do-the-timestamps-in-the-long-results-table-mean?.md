@@ -6,7 +6,7 @@
 * Answered_relative = As above, relative to the pageload, submillisecond precision, will not work in old browsers.
 
 See here for an example of this data can be analysed.
-https://rubenarslan.github.io/initial_elevation_bias
+https://rubenarslan.github.io/routinely_randomise/
 
 
 The client-side values are set here: https://github.com/rubenarslan/formr.org/blob/169bb60ae128ef32254d5d455ffdc534ec55f868/webroot/assets/common/js/survey.js#L353
