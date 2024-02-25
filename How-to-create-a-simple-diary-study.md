@@ -7,11 +7,11 @@ In the following example you want participants to complete a daily mood question
 
 ![survey](https://cloud.githubusercontent.com/assets/9640411/5381217/742d6fde-809f-11e4-9a0a-d082bf0904e3.jpg)
 
-Before the actual diary study begins, you can inquire personal information and participants' email adresses.This questionnaire appears only once.
+Before the actual diary study begins, you can inquire personal information and participants' email addresses. This questionnaire appears only once.
 
 ![pause](https://cloud.githubusercontent.com/assets/9640411/5381220/74323820-809f-11e4-92e6-d514f6b3a5d7.jpg)
 
-The pause ensures that participants can only complete the survey when a specific time of the day is reached (e.g. 6pm). Before that time the survey is not accessible. 
+The pause ensures that participants can only complete the survey when a specific time of the day is reached (e.g. 6 pm). Before that time the survey is not accessible. 
 
 ![email](https://cloud.githubusercontent.com/assets/9640411/5381221/74326016-809f-11e4-8737-c838f2060cb7.jpg)
 
@@ -34,11 +34,11 @@ With the aid of a Skip Backward participants jump back to the pause (position 2)
 A Stop point indicates the end of your diary study. Participants only arrive here when the survey was completed as often as requested, i.e. 7 days in a row. 
 
 Further explanations:
-Starting at 1, participants would complete the short questionnaire about personal information. They could do that whenever they follow the link, but thereafter they would have to wait until 6pm before the real diary survey is accessible. (At 6pm participants would also receive an invitation/ a reminder email.) After the completion, the Skip Backward would send the participants back to the pause, where you could thank them and give the instruction to close their web browser. Once it is 6pm again, participants would automatically receive another invitation and complete the diary again and so on. Once this cycle was repeated 7 times, the study is over. 
+Starting at 1, participants would complete the short questionnaire about personal information. They could do that whenever they follow the link, but thereafter they would have to wait until 6 pm before the real diary survey is accessible. (At 6 pm participants would also receive an invitation/ a reminder email.) After the completion, the Skip Backward would send the participants back to the pause, where you could thank them and give the instruction to close their web browser. Once it is 6 pm again, participants would automatically receive another invitation and complete the diary again and so on. Once this cycle was repeated 7 times, the study is over. 
 
 Adding a Skip Forward:
 Adding a Skip Forward to the run can be really beneficial in some cases:
-In the preceding run the diary survey is accessible after 6pm which also includes 11 pm, 3am or 5 pm. That means, when the participant does not react, i.e., complete the survey in the evening, the diary stays accessible during the whole day and thereafter. A Skip Forward alows to integrate a further condition: If the participant reacts within 7 hours, which means he or she follows the link, everything goes on as described above. If the participant does not react the Skip Forward skips the diary survey and jumps directly to the Skip Backward and consequently to the pause. Thus the next diary will only be accessible after 6pm.
+In the preceding run the diary survey is accessible after 6 pm which also includes 11 pm, 3 am or 5 pm. That means, when the participant does not react, i.e., complete the survey in the evening, the diary stays accessible during the whole day and thereafter. A Skip Forward allows to integrate a further condition: If the participant reacts within 7 hours, which means he or she follows the link, everything goes on as described above. If the participant does not react the Skip Forward skips the diary survey and jumps directly to the Skip Backward and consequently to the pause. Thus the next diary will only be accessible after 6 pm.
 
 You can combine the present example of a diary study with further elements, such as a personalized feedback for participants or additional conditions.
 
