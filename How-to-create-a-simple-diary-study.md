@@ -3,7 +3,7 @@ How to...
 
 In a diary study participants are requested to complete a questionnaire several times or even regularly, e.g. every day for a month. Therefore, it is crucial to create a loop in the run so that participants jump back to the actual survey whenever a specific condition is fulfilled. Moreover, you probably want to send reminder emails to your participants to ensure their regular participation. 
 
-In the following examaple you want participants to complete a daily mood questionnaire for a whole week. Such a simple diary study can be structured in the following way:
+In the following example you want participants to complete a daily mood questionnaire for a whole week. Such a simple diary study can be structured in the following way:
 
 ![survey](https://cloud.githubusercontent.com/assets/9640411/5381217/742d6fde-809f-11e4-9a0a-d082bf0904e3.jpg)
 
