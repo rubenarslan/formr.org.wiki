@@ -10,14 +10,12 @@ If it shows `TRUE`, the package works there. If it shows `FALSE`, ask the people
 ## For maintainers
 Here's some information for people who maintain the OpenCPU server of a formr instance. Researchers don't need it.
 
-### Docker installs
-If you run formr with [formr-docker](https://github.com/rubenarslan/formr-docker), the default package set is the list in [`opencpu/custom_packages_default.R`](https://github.com/rubenarslan/formr-docker/blob/main/opencpu/custom_packages_default.R). It's built into the OpenCPU image, together with the formr R package. After installing it, the image removes igraph, igraphdata, ggraph, tidygraph, sf, terra, raster and RMySQL again (see `opencpu/Dockerfile`), so these aren't available there.
-
-To add packages of your own, list them in `opencpu/custom_packages.R` (`setup.sh` makes it from `custom_packages.R.example`) and run `docker compose restart opencpu`. The image also removes duplicates of OpenCPU's own packages for you (`opencpu/clean_up_duplicate_packages.R`, see below for why).
+### Which packages to install
+Install the packages the researchers on your instance need, and the formr R package, which formr's R code relies on. If your instance runs on formr's Docker deployment, it comes with a default set of packages, and you can add your own to that deployment's package list.
 
 ### Dependencies
 
-Some of the default packages have apt-dependencies. formr-docker's `opencpu/Dockerfile` installs the following on top of the `opencpu/base` image to build them:
+Some common packages need system libraries to build. On top of the `opencpu/base` image, these cover the usual ones:
 
 ```
 apt-get install build-essential gfortran libboost-all-dev \
@@ -28,9 +26,9 @@ apt-get install build-essential gfortran libboost-all-dev \
  apparmor apparmor-profiles apparmor-utils libapparmor-dev
 ```
 
-### List of Packages
+### Installing them
 
-On a manual install, start from the same list: run `install.packages()` on the `install_these` vector in `custom_packages_default.R`, then install the formr R package:
+Install the packages with `install.packages()`, then the formr R package:
 
 ```r
 remotes::install_github("rubenarslan/formr")
