@@ -44,7 +44,7 @@ Insert items of type "submit" wherever you want a page break. Users will only pr
 ## Is the formr-Output compatible with SPSS?
 
 You can export Excel tables which are easy to get into SPSS. There’s also CSV and TSV, both of which can be imported into SPSS too.
-There are a few niceties to using R (e.g. auto-aggregation of scales and computation of alphas, you can simulate data based on the item tables if you want to test your feedback), but it isn't necessary at all. And of course, using R you have wide array of choices to export data to CSV, Stata, Excel, SPSS etc. The formr package can also automatically label your items in SPSS if you use `formr_results()` and `haven::write_sav()`.
+There are a few niceties to using R (e.g. auto-aggregation of scales and computation of alphas, you can simulate data based on the item tables if you want to test your feedback), but it isn't necessary at all. And of course, using R you have wide array of choices to export data to CSV, Stata, Excel, SPSS etc. The formr package can also automatically label your items in SPSS if you use `formr_api_results()` and `haven::write_sav()` (see [Import your data to R using the `formr` package](https://github.com/rubenarslan/formr.org/wiki/Import-your-data-to-R-using-the-%60formr%60-package)).
 
 
 ## What does this error message mean "There were problems with openCPU."?
