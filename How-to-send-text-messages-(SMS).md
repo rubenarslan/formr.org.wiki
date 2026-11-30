@@ -14,7 +14,7 @@ To send a text message via formr using Clickatell, follow these steps:
 
 5. Now you have two options:
 
-   a) If you want formr to keep trying when the text message can't be sent (e.g. because the provider is down), write this into the box: 
+   a) If you want formr to keep trying when the text message can't be sent (e.g. because the provider is down), and your formr version tries again after an error (see the explanation below), write this into the box: 
       ```r
       sent <- text_message_clickatell("49163777848484", 
          paste0("Hi dear user, please take part in our study again: ", .formr$login_link), 
@@ -34,9 +34,11 @@ To send a text message via formr using Clickatell, follow these steps:
       __Explanation for a/b:__ To formr, if the R code inside "External" returns an address (starting with `http`), it
       sends the participant there. If it returns anything else, e.g. `FALSE`, it understands "done there, go on here".
       The R function returns `TRUE` on success and `FALSE` on failure, so in (a) `stop()` turns a failure into an R
-      error. After an error, formr tries the External again later (every 10 minutes, unless your instance changed that)
-      and emails you about it. The participant stays at this module until it works, so (a) only suits errors that go
-      away. This page used to put a `!` in front of the call for (a). That no longer retries, because formr also goes
+      error. After an error, newer formr versions try the External again every 10 minutes (unless your instance changed
+      that) and email you about it; the participant stays at this module until it works, so (a) only suits errors that
+      go away. Older versions, including the public releases up to 1.7.1, don't try again by themselves: the
+      participant stays at the module until they open the study or you move them on. There, use (b), or give the
+      External an expiry. This page used to put a `!` in front of the call for (a). That no longer retries, because formr also goes
       on after `TRUE`.
 
 6. Change "49163777848484" to the variable, that contains the numbers of your participants, e.g. contact$mobile. You can also start with changing it to your own number to try if your SMS-module works. Either way, this is where you define who receives your message.
@@ -78,6 +80,6 @@ result = POST(
 )
 (result2 = content(result))
 
-if(!is.null(result2$error_code)) stop("The text message could not be sent.") # formr tries again later, see step 5
+if(!is.null(result2$error_code)) stop("The text message could not be sent.") # formr may try again later, see step 5
 FALSE
 ```
