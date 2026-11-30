@@ -26,7 +26,7 @@ The statement starting with $call_formr makes SoSciSurvey call formr and tell it
 
 Until SoSciSurvey has called or the External link has expired in formr, the run in formr will not move on.
 
-Now, if you want to loop a SoSciSurvey for e.g. experience sampling in formr, you can implement a SkipBackward with the condition `finished(externals) < 10`. Until your participant has finished ten external surveys, the run will loop back.
+Now, if you want to loop a SoSciSurvey for e.g. experience sampling in formr, you can implement a SkipBackward with the condition `sum(!is.na(externals$ended)) < 10`. Until your participant has finished ten external surveys, the run will loop back.
 
 ## Potential pitfalls
 - You have to send your participants a link to the formr run (e.g. in an email use {{login_link}}), otherwise formr won't know they've starting filling out the external survey.
