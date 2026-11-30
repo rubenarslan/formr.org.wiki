@@ -14,7 +14,7 @@ remotes::install_github("rubenarslan/formr")
 ## Step 2: Get an API credential
 You will want to keep your credentials private, so you should not put them in the R Markdown file. You also don't need your formr password for this. You create an API credential instead, a `client_id` and a `client_secret` that can only do what you allow.
 
-1. In formr, open your account page and go to *API Credentials*. The API needs admin level 2 on your account, and new accounts have level 1. If the tab says you have no API access, ask the people who run your formr instance for it.
+1. In formr, open your account page and go to *API Credentials*. The API needs admin level 2 on your account. The rights to create studies give level 1. If the tab says you have no API access, ask the people who run your formr instance for it.
 2. Give the credential a label, e.g. `download`, and tick the scopes `data:read` (your participants' answers), `run:read` (`formr_api_results()` reads your study's modules) and `session:read` (so it can leave out your test users).
 3. Under runs, select your study. If you select none, the credential can read all your studies.
 4. Click *Create credential*. The page shows the `client_id`, the `client_secret` and the R commands that store them. Copy them right away, because formr can't show the secret again.
@@ -49,7 +49,7 @@ results_by_survey <- formr_api_results("my-study", join = FALSE)
 survey_data <- results_by_survey$survey_name
 ```
 
-"my-study" here is the name of your study in formr, the one in its admin address (`admin/run/my-study`). `formr_api_results()` fetches the results of every survey in the study and joins them into one data frame. It reverse-scores items whose name ends in "R" and computes your scales (items such as `extraversion1`, `extraversion2R` and `extraversion3` become `extraversion`). Your question texts and the labels of your response options come along too.
+"my-study" here is the name of your study in formr, the one in its admin address (`admin/run/my-study`). `formr_api_results()` fetches the results of every survey in the study and joins them into one data frame. If more than one table comes back (several surveys, or a study whose Shuffle has assigned someone), every survey column except `session` gets the survey's name added, e.g. `extraversion_big5`. If people fill out more than one survey several times, as in a diary, use `join = FALSE` and combine the tables yourself: the joined data frame pairs every row of one survey with every row of the other, without a warning. It reverse-scores items whose name ends in "R" and computes your scales (items such as `extraversion1`, `extraversion2R` and `extraversion3` become `extraversion`). Your question texts and the labels of your response options come along too.
 
 Your own test participants are left out unless you set `remove_test_sessions = FALSE`. So are participants you added under *New Named User* with a name: formr puts `XXX` into their user codes, and the package takes every such code for a test. If you invited people that way, set `remove_test_sessions = FALSE` and leave out your test users yourself.
 

@@ -8,7 +8,7 @@ That's because the labels are included in the data object you downloaded: choice
 You can switch to the choice labels using the `haven::as_factor` function.
 
 ## Replacing numeric values with choice labels for a single column
-Imagine you have a column named **degree_studied** with the responses to the question "What degree do you study for?".
+Imagine you have a column named **degree_studied** with the responses to the question "What degree do you study for?" (in a joined data frame the column may be called `degree_studied_intake`).
 Replace the numeric values in this column with the choice labels like so:
 
 ```
