@@ -1,4 +1,4 @@
-*This page used to rely on a script in a Pause's text. Many formr instances don't run scripts that study authors write, and then that script does nothing. The two ways below work without one.*
+*This page used to rely on a script in a Pause's text. The two ways below need no script of your own.*
 
 Sometimes you want to show participants feedback. Usually, people would use a Stop button for this and end their study at the feedback, so that participants can return to the feedback later. 
 
@@ -20,7 +20,7 @@ Put the feedback in a `note` item. Its label can hold Markdown and R code, like 
 
 - Pos. 30. the rest of your study.
 
-The number is in milliseconds, so `-120000` is two minutes. The Go on button stays greyed out for that long, with a bar that counts down, and then the participant can click it. A positive number does the opposite: it sends the page by itself after that time. The button is part of formr's own scripts, so it works in classic and Form (v2) surveys, also on instances that don't run study authors' scripts. If the participant reloads the page, the two minutes start again.
+The number is in milliseconds, so `-120000` is two minutes. The Go on button stays greyed out for that long, with a bar that counts down, and then the participant can click it. A positive number does the opposite: it sends the page by itself after that time. The button is part of formr's own scripts, so it works in classic and Form (v2) surveys. If the participant reloads the page, the two minutes start again.
 
 ## With a Pause
 
@@ -44,13 +44,13 @@ Set the Pause to wait 2 minutes and leave *relative to* empty, so formr counts f
 }
 ```
 
-The participant sees the text until the two minutes are over. Then formr moves them on to the next module, and the open page reloads by itself and shows it. If that doesn't happen within a couple of minutes, the page asks them to reload it. Older formr versions didn't reload the page, so participants stayed on it until they reloaded it themselves.
+The participant sees the text. When the two minutes are over, formr moves them on to the next module. Depending on your formr version, the open page then reloads by itself, or shows a "Page expired" message with a Reload button that takes them there.
 
 This page used to suggest a second Pause for this, with `relative_to` set to `2` and no wait. That doesn't work: *relative to* takes R code that gives a date and time, or `TRUE` or `FALSE`, so formr reports `2` as an error. Use the wait of 2 minutes above.
 
-## With a script (only where study scripts run)
+## With a script
 
-On instances that run study authors' scripts, you can show a "Go on" button after two minutes with a script in the Pause's text. The people who run a formr instance can switch these scripts off, or allow them only for studies they approved. Then the script doesn't run and the button never shows up, so prefer the ways above.
+You can also show a "Go on" button after two minutes with a script in the Pause's text:
 
 ```json
 {
